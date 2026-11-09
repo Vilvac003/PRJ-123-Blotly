@@ -140,7 +140,7 @@ fm_reserved2: ""
 
 ![Blotly zostava](../img/blotly-assembled.png)
 
-*Stav k 2. 11. 2026: návrh a 3D model sú hotové, prototyp sa zostavuje. Miesta označené TODO doplníme po zostavení a testoch.*
+*Stav k 9. 11. 2026: návrh a 3D model sú hotové a elektronika je zapojená na breadboarde. Osadenie do skrinky, firmvér a testy ešte ostávajú. Miesta označené TODO doplníme po ich dokončení.*
 
 ## Popis riešenia
 
@@ -162,12 +162,16 @@ Doménový model: používateľ, meranie, papierik, kazeta a zariadenie (UML tri
 
 ## Súčiastky
 
+![Súčiastky z objednávky](../img/real-components.jpg)
+
+*Súčiastky pred zapojením: rezistory, tranzistory, tlačidlá, OLED, svetelné senzory, LED, breadboard, prepojovacie káble a ESP32-C3.*
+
 | Časť | Súčiastka | Orientačná cena |
 |------|-----------|-----------------|
 | Riadenie | ESP32-C3 SuperMini (záložný kus ~5,90 €) | TODO |
-| Senzor | digitálny svetelný senzor I²C (BH1750 / TSL2591) | TODO |
+| Senzor | svetelný senzor BH1750 (I²C) | TODO |
 | Displej | OLED 0,96″ 128×64 I²C (LaskaKit) | 5,25 € |
-| Osvetlenie | biela LED 5 mm, 3 mm stavová LED | TODO |
+| Osvetlenie | biela LED 5 mm, 3 mm dvojfarebná stavová LED | TODO |
 | Spínanie LED | tranzistor 2N2222 ×2 | 0,05 €/ks |
 | Rezistory | sada 30 hodnôt × 20 ks (100 Ω, 330 Ω, 1 kΩ) | 2,90 € |
 | Prepojenie | breadboard 830 (1,60 €), prepojovacie káble (2,20 €) | 3,80 € |
@@ -221,6 +225,25 @@ ESP32-C3 riadi všetko: cez I²C komunikuje so svetelným senzorom a OLED disple
 
 ![Spínanie LED](../img/led-driver.svg)
 
+### Zapojenie na breadboarde
+
+| Funkcia | Pin ESP32-C3 |
+|---------|--------------|
+| I²C SDA (BH1750, OLED) | GPIO6 |
+| I²C SCL (BH1750, OLED) | GPIO7 |
+| Biela LED (cez 2N2222) | GPIO4 |
+| Stavová LED – červená | GPIO3 |
+| Stavová LED – zelená | GPIO0 |
+| Tlačidlo | GPIO1 |
+
+OLED a BH1750 sú napájané z 3,3 V. Pin 5 V ide len cez rezistor 100 Ω k bielej LED (spína ju tranzistor 2N2222). Dvojfarebná stavová LED má pre každú farbu rezistor 330 Ω.
+
+![Zapojenie na breadboarde](../img/wiring-breadboard-layout.jpg)
+
+Postup zapájania po krokoch začína jednoduchým testom len s ESP32 a OLED:
+
+![Prvý test – ESP32 a OLED](../img/wiring-first-test.jpg)
+
 ### Konštrukcia
 
 Všetky diely sú parametricky modelované v Pythone ([`hardware/model.py`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/hardware/model.py)) a tlačia sa z PLA alebo PETG. Skrinka a kazeta sú **čierne**, aby optika zostala svetlotesná.
@@ -251,6 +274,14 @@ Postup merania ako aktivitný diagram:
 
 ![Aktivitný diagram](../img/ea-activity.png)
 
+Komunikácia komponentov počas jedného merania (sekvenčný diagram):
+
+![Sekvenčný diagram](../img/ea-sequence.png)
+
+Stavy firmvéru (stavový diagram):
+
+![Stavový diagram](../img/ea-state.png)
+
 1. Papierik v kazete pritlačte odberníkom na vlasy alebo pokožku hlavy.
 2. Kazetu vsuňte do tunela v Blotly.
 3. Stlačte tlačidlo. LED presvieti papierik a senzor zmeria prejdené svetlo.
@@ -260,16 +291,26 @@ Postup merania ako aktivitný diagram:
 
 ## Finálny prototyp
 
-TODO – fotky zostaveného prototypu, video a výsledky prvých meraní.
+Elektronika je zapojená na breadboarde podľa schémy vyššie (zatiaľ bez 3D skrinky):
 
-Zatiaľ je hotový 3D model a plagát:
+![Zapojený prototyp na breadboarde](../img/real-breadboard-overview.jpg)
+
+![Detail zapojenia](../img/real-breadboard-detail.jpg)
+
+ESP32-C3 SuperMini s prispájkovanými pinmi:
+
+![ESP32-C3 s prispájkovanými pinmi](../img/real-esp32-soldered.jpg)
+
+TODO – video a výsledky prvých meraní.
+
+Plagát projektu:
 
 ![Plagát Blotly](../img/poster-preview.png)
 
 ## Záver a budúci vývoj
 
-- **Hotové:** princíp, 3D model, výber súčiastok, plagát, dokumentácia.
-- **Zostáva:** zostavenie prototypu, firmvér, kalibrácia a overenie opakovateľnosti.
+- **Hotové:** princíp, 3D model, výber súčiastok, zapojenie elektroniky na breadboarde, plagát, dokumentácia.
+- **Zostáva:** osadenie do 3D skrinky, firmvér, kalibrácia a overenie opakovateľnosti.
 - **Nápady do budúcna:** ukladanie histórie meraní, mobilná aplikácia, porovnanie s profesionálnym prístrojom.
 
 ---

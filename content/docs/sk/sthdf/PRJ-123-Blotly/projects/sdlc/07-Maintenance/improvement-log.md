@@ -139,7 +139,7 @@ fm_reserved2: ""
 | Úprava | Dôvod | Stav |
 |--------|-------|------|
 | Rozšíriť vrecko pre senzor | BH1750 má 21×16 mm a vrecko je presne 21 mm | TODO |
-| Zjednotiť typ senzora | model počíta s TSL2591, nákup s BH1750 | TODO |
+| Zjednotiť typ senzora | model.py počíta s TSL2591, zapojenie aj nákup používajú BH1750 | TODO |
 | Pridať čiapočku tlačidla | tlačidlo 12×12×4,3 mm | TODO |
 | Prispôsobiť dĺžku pružiny | zvolená pružina 0,8×8,3×60 mm | TODO |
 | Pridať 3 mm stavovú LED do nákupu | je v modeli, nie v nákupnom zozname | TODO |

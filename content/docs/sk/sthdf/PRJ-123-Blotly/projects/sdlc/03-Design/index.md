@@ -146,6 +146,10 @@ fm_reserved2: ""
 
 ![Technologický diagram](../../../img/ea-technology.png)
 
+![Sekvenčný diagram](../../../img/ea-sequence.png)
+
+![Stavový diagram](../../../img/ea-state.png)
+
 ![Rozložený model](../../../img/blotly-exploded.png)
 
 ---

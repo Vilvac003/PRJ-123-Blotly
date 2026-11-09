@@ -154,7 +154,8 @@ fm_reserved2: ""
 ## 🏆 Finálny produkt
 - Repozitár: [https://github.com/Vilvac003/PRJ-123-Blotly](https://github.com/Vilvac003/PRJ-123-Blotly)
 - Plagát: [`poster/blotly.pdf`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/poster/blotly.pdf)
-- Screenshoty / demo / video: TODO
+- Fotky zapojeného prototypu: pozri [Project Outcomes](../project-outcomes/index.md)
+- Demo / video: TODO
 
 ## 🧭 Porovnanie s Project Summary
 - TODO – plán vs. skutočnosť po dokončení

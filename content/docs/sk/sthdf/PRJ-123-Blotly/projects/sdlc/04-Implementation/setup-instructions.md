@@ -156,7 +156,19 @@ Hotové STL sú aj priamo v [`hardware/stl`](https://github.com/Vilvac003/PRJ-12
 5. Uzatvorte veko 4 skrutkami M3×8.
 6. Do odberníka vložte pružinu a zaistite piest čapom (skrutka M3).
 
-## 4. Firmvér
+## 4. Zapojenie na breadboarde
+
+Zapájajte po krokoch, začnite jednoduchým testom len s ESP32-C3 a OLED (kroky 1 až 16):
+
+![Prvý test – ESP32 a OLED](../../../img/wiring-first-test.jpg)
+
+Potom doplňte senzor, tranzistor s LED, stavovú LED a tlačidlo podľa úplnej schémy:
+
+![Úplné zapojenie](../../../img/wiring-breadboard-layout.jpg)
+
+Pri teste papierika držte bielu LED asi 1 cm nad senzorom BH1750 a papierik medzi nimi.
+
+## 5. Firmvér
 TODO
 
 ---

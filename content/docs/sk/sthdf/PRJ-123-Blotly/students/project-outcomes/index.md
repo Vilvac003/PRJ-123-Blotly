@@ -144,9 +144,10 @@ fm_reserved2: ""
 - Parametrický 3D model všetkých dielov a vygenerované STL aj GLB náhľady.
 - Výber súčiastok a dodávateľov.
 - Produktový plagát Blotly.
+- Elektronika zapojená na breadboarde (ESP32-C3, OLED, BH1750, LED, tlačidlo), pozri fotky nižšie.
 
 **Nefunguje / chýba:**
-- Zostavený fyzický prototyp, firmvér pre ESP32-C3, kalibrácia a testy.
+- Osadenie do 3D skrinky, firmvér pre ESP32-C3, kalibrácia a testy.
 - Model ešte nezohľadňuje všetky úpravy zo zoznamu súčiastok (pozri nižšie).
 
 ## 🧩 Výstupy podľa SDLC / V-modelu
@@ -155,7 +156,7 @@ fm_reserved2: ""
 3. **Solution Architecture:** ESP32-C3 (I²C zbernica zdieľaná senzorom a OLED), LED spínaná 2N2222, napájanie cez USB-C.
 4. **Analysis:** porovnanie troch princípov (kapacitný, optický, kamerový) – zvolený optický.
 5. **Design:** [`hardware/model.py`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/hardware/model.py), STL v [`hardware/stl`](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/hardware/stl), GLB v [`hardware/glb`](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/hardware/glb).
-6. **Implementation:** TODO – tlač dielov, zostavenie, firmvér.
+6. **Implementation:** zapojenie na breadboarde je hotové (pozri fotky); TODO – tlač dielov, osadenie do skrinky, firmvér.
 7. **Verification & Testing:** TODO – referencia čistého papierika, papierik s jojobovým olejom, opakovateľnosť, svetlotesnosť.
 8. **Operation:** TODO – návod na používanie a údržbu.
 
@@ -163,7 +164,13 @@ fm_reserved2: ""
 - Repozitár: [https://github.com/Vilvac003/PRJ-123-Blotly](https://github.com/Vilvac003/PRJ-123-Blotly)
 - Plagát: [`poster/blotly.pdf`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/poster/blotly.pdf)
 - 3D náhľad zostavy a rozloženia: `poster/blotly-hero-assembled.png`, `poster/blotly-hero-exploded.png`
-- Fotky/video/demo prototypu: TODO
+- Fotky prototypu na breadboarde: pozri nižšie, video/demo: TODO
+
+![Zapojený prototyp](../../img/real-breadboard-overview.jpg)
+
+![Detail zapojenia](../../img/real-breadboard-detail.jpg)
+
+![Schéma zapojenia](../../img/wiring-breadboard-layout.jpg)
 
 ![Blotly – zostava](https://github.com/Vilvac003/PRJ-123-Blotly/raw/main/poster/blotly-hero-assembled.png)
 
@@ -172,11 +179,11 @@ fm_reserved2: ""
 |------|------|
 | Princíp a návrh | ✅ hotové |
 | 3D model | ✅ hotové (treba doladiť, pozri nižšie) |
-| Prototyp | ⏳ TODO |
+| Prototyp | 🔄 elektronika zapojená na breadboarde, skrinka TODO |
 | Firmvér a meranie | ⏳ TODO |
 | Dokumentácia | 🔄 rozpracované |
 
-**Známe úpravy modelu:** `model.py` počíta s TSL2591, kým nákupný zoznam s BH1750 (21×16 mm, vrecko je presne 21 mm); doplniť čiapočku tlačidla a prispôsobiť dĺžku pružiny (0,8×8,3×60 mm).
+**Známe úpravy modelu:** `model.py` počíta s TSL2591, kým zapojenie aj nákup používajú BH1750 (21×16 mm, vrecko je presne 21 mm); doplniť čiapočku tlačidla a prispôsobiť dĺžku pružiny (0,8×8,3×60 mm).
 
 ---
 

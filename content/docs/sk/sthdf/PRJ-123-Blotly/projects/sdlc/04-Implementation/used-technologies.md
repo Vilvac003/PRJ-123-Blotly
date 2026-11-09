@@ -136,7 +136,7 @@ fm_reserved2: ""
 
 # 🧰 Used Technologies
 
-- **Hardvér:** ESP32-C3 SuperMini, digitálny svetelný senzor (I²C), biela LED, OLED SSD1306/SSD1315, tranzistor 2N2222
+- **Hardvér:** ESP32-C3 SuperMini, svetelný senzor BH1750 (I²C), biela LED, OLED SSD1306/SSD1315, tranzistor 2N2222
 - **3D modelovanie:** Python, `manifold3d`, `trimesh`, `numpy`
 - **3D tlač:** FDM, PLA alebo PETG, vrstva 0,2 mm
 - **Firmvér:** TODO (napr. Arduino/PlatformIO, knižnice pre SSD1306 a senzor)

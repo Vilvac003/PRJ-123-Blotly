@@ -139,13 +139,24 @@ fm_reserved2: ""
 | Časť | Stav |
 |------|------|
 | 3D model (`hardware/model.py`, STL, GLB) | ✅ hotové |
-| Nákup súčiastok | 🔄 zoznam hotový |
-| Tlač a zostavenie | ⏳ TODO |
+| Nákup súčiastok | ✅ súčiastky sú k dispozícii (foto nižšie) |
+| Zapojenie na breadboarde | ✅ hotové (foto nižšie) |
+| Tlač a zostavenie skrinky | ⏳ TODO |
 | Firmvér pre ESP32-C3 | ⏳ TODO |
 
 - [Použité technológie](./used-technologies.md)
 - [Postup zostavenia](./setup-instructions.md)
 - [Štruktúra kódu](./code-structure.md)
+
+## Fotky
+
+![Zapojený prototyp](../../../img/real-breadboard-overview.jpg)
+
+![Detail zapojenia](../../../img/real-breadboard-detail.jpg)
+
+![ESP32-C3 s prispájkovanými pinmi](../../../img/real-esp32-soldered.jpg)
+
+![Súčiastky](../../../img/real-components.jpg)
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

@@ -146,11 +146,35 @@ fm_reserved2: ""
 
 ![Digitálne dvojča](../../../img/ea-digital-twin.png)
 
+## Sekvencia jedného merania
+
+![Sekvenčný diagram](../../../img/ea-sequence.png)
+
+## Stavy firmvéru
+
+![Stavový diagram](../../../img/ea-state.png)
+
 ## Zapojenie bielej LED
 
 ![Spínanie LED](../../../img/led-driver.svg)
 
-Svetelný senzor a OLED zdieľajú rovnakú I²C zbernicu (SDA/SCL). Presné čísla pinov ESP32-C3 sa doplnia vo firmvéri.
+Svetelný senzor a OLED zdieľajú rovnakú I²C zbernicu (SDA/SCL).
+
+## Zapojenie pinov a breadboard
+
+| Funkcia | Pin ESP32-C3 |
+|---------|--------------|
+| I²C SDA (BH1750, OLED) | GPIO6 |
+| I²C SCL (BH1750, OLED) | GPIO7 |
+| Biela LED (cez 2N2222) | GPIO4 |
+| Stavová LED – červená | GPIO3 |
+| Stavová LED – zelená | GPIO0 |
+| Tlačidlo | GPIO1 |
+
+OLED a BH1750 sú napájané z 3,3 V. Pin 5 V ide len cez rezistor 100 Ω k bielej LED (spína ju tranzistor 2N2222). Dvojfarebná stavová LED má pre každú farbu rezistor 330 Ω.
+
+![Zapojenie na breadboarde](../../../img/wiring-breadboard-layout.jpg)
+
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

@@ -200,7 +200,7 @@ fm_reserved2: ""
 - Presnosť bez kalibrácie voči referenčnému prístroju nie je známa.
 - Rôzne papieriky môžu mať rôznu priepustnosť (nutná referencia pre konkrétny typ).
 - Dostupnosť súčiastok (niektoré položky boli vypredané, napr. OLED v Techfune).
-- Presný typ senzora (TSL2591 / BH1750) treba zjednotiť s modelom.
+- Zapojenie používa senzor BH1750, kým 3D model počíta s TSL2591, takže treba upraviť model.
 
 ## 9️⃣ Reflexia a ďalšie kroky
 - Očakávame, že sa naučíme návrh optického merania, prácu s I²C senzormi a návrh dielov pre 3D tlač.

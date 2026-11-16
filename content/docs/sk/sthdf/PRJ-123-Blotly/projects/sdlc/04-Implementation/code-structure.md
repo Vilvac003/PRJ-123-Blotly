@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "code structure"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Štruktúra kódu"
+description: "Štruktúra riešenia"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -134,24 +134,19 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: PRJ-123-Blotly -->
 
-# 🧩 Code Structure
+# 🧩 Štruktúra riešenia
 
-```
-hardware/
-├── model.py      parametrický model (Python)
-├── stl/          diely pripravené na tlač
-├── glb/          3D náhľady zostavy a rozloženia
-└── README.md
-firmware/
-└── sebum_meter_test/   firmvér pre ESP32-C3 (Arduino)
-models/           Enterprise Architect model (.qea)
-poster/           plagát a obrázky
-content/docs/     dokumentácia, obrázky a videá
-```
+Riešenie tvoria tri časti:
 
-`model.py` obsahuje funkcie `base_body()`, `base_plate()`, `cassette()`, `sampler_sleeve()` a `sampler_piston()`. Rozmery sú na začiatku súboru ako parametre.
+| Časť | Čo obsahuje |
+|------|-------------|
+| Firmvér | program pre ESP32-C3 napísaný v Arduine: stavový automat riadený jedným tlačidlom |
+| 3D model | parametrický model skrinky, veka, kazety a odberníka |
+| Diagramy | model v Enterprise Architect ([diagramy](../03-Design/ea-diagrams.md)) |
 
-Firmvér (`firmware/sebum_meter_test/sebum_meter_test.ino`) je jednoduchý stavový automat riadený jedným tlačidlom: inicializácia (kontrola senzora a displeja), čakanie na čistý pásik, meranie referencie, čakanie na vzorku, meranie vzorky a zobrazenie výsledku (pozri [stavový diagram](../03-Design/architecture-diagram.md)). Dlhé stlačenie (1,5 s) referenciu zmaže.
+Firmvér prechádza stavmi: inicializácia (kontrola senzora a displeja), čakanie na čistý pásik, meranie referencie, čakanie na vzorku, meranie vzorky a zobrazenie výsledku (pozri [stavový diagram](../03-Design/ea-diagrams.md)). Dlhé stlačenie (1,5 s) referenciu zmaže.
+
+3D model pozostáva z piatich dielov: skrinka, spodné veko, kazeta, puzdro odberníka a piest odberníka. Rozmery sú parametre, takže zmena jednej hodnoty sa prenesie do všetkých dielov.
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

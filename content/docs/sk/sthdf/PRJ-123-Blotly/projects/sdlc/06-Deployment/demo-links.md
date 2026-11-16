@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "demo links"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Demo a odkazy"
+description: "Videá a odkazy"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -134,16 +134,15 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: PRJ-123-Blotly -->
 
-# 🔗 Demo Links
+# 🔗 Videá a odkazy
 
 [![Ukážka merania](../../../img/demo-strip.jpg)](../../../video/blotly-demo.mp4)
 
 ▶ [Video: celý postup merania (22 s)](../../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../../video/blotly-start.mp4)
 
-- GitHub repozitár: [https://github.com/Vilvac003/PRJ-123-Blotly](https://github.com/Vilvac003/PRJ-123-Blotly)
-- Plagát: [`poster/blotly.pdf`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/poster/blotly.pdf)
-- 3D modely: [`hardware/`](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/hardware)
-- Enterprise Architect model: [`models/`](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/models)
+- [Plagát (PDF, A4)](../../../files/blotly-poster.pdf)
+- [Prezentácia](../../../presentation/index.md)
+- [Všetky diagramy z Enterprise Architect](../03-Design/ea-diagrams.md)
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

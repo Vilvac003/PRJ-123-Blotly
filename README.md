@@ -1,6 +1,8 @@
 # Blotly – Umyť dnes? Zmeraj, nehádaj.
 
-![Blotly](content/docs/sk/sthdf/PRJ-123-Blotly/img/blotly-banner.png)
+![Odber vzorky papierikom pri koreňoch vlasov](content/docs/sk/sthdf/PRJ-123-Blotly/img/hair-care.jpg)
+
+*Zdravé vlasy začínajú pri pokožke hlavy. Blotly ti pomôže pochopiť, čo tvoje vlasy práve potrebujú.*
 
 **Blotly** je otvorený merač mastnoty vlasov a pokožky hlavy. Zmatňujúci papierik nasaje maz, biela LED ho presvieti a senzor BH1750 zmeria, koľko svetla prešlo. Prototyp je **funkčný**: zmeria referenciu čistého papierika a potom vzorku a výsledok ukáže na displeji v % voči referencii (ukážka: 841 lx → 142,7 %).
 

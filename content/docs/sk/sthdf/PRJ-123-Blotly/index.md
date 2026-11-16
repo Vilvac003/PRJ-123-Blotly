@@ -27,7 +27,7 @@ dao: "sthdf"
 title: "PRJ-123 Blotly"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly – otvorený merač mastnoty vlasov a pokožky hlavy"
+description: "Blotly – merač mastnoty vlasov"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -135,23 +135,30 @@ fm_reserved2: ""
 
 # PRJ-123 — Overview
 
-![Blotly – Umyť dnes? Zmeraj, nehádaj.](./img/blotly-banner.png)
+![Odber vzorky papierikom pri koreňoch vlasov](./img/hair-care.jpg)
+
+## Zdravé vlasy začínajú pri pokožke hlavy
+
+Každé vlasy sú iné. Niektoré sa mastia už na druhý deň, iné vydržia aj týždeň. Mnohí z nás ich preto umývajú „pre istotu“ každý deň, alebo naopak čakajú príliš dlho. Pokožka hlavy pritom najlepšie vie, čo potrebuje, len my to nevieme zistiť.
+
+**Blotly** je malý pomocník pri starostlivosti o vlasy. Jednoduchým meraním ukáže, koľko mazu vaša pokožka hlavy práve produkuje, a vy si podľa čísla nastavíte rutinu: kedy umyť, aký šampón vyskúšať a ako zmeny ovplyvňujú vaše vlasy.
+
+- **Poznaj svoje vlasy.** Číslo namiesto odhadu.
+- **Nastav si rutinu.** Sleduj, ako vlasy reagujú na šampón a zmeny v starostlivosti.
+- **Dopraj im presne toľko, koľko treba.** Bez zbytočného umývania a bez zbytočného čakania.
+
+*Blotly je učebný prototyp a nenahrádza lekára ani zdravotnícky prístroj.*
 
 **Blotly — Umyť dnes? Zmeraj, nehádaj.**
 
 *Viliam Vachan (ST048), Tomáš Majerník (ST039)*
 
-Blotly je otvorený merač mastnoty vlasov a pokožky hlavy. Zmatňujúci papierik nasaje maz, biela LED ho presvieti a svetelný senzor zmeria, koľko svetla prešlo. Čím mastnejší papierik, tým viac svetla. Skrinku aj odberník vzorky si môže každý vytlačiť na 3D tlačiarni a elektroniku zložiť z bežne dostupných súčiastok (orientačne ~30 €).
-
-**Stav: funkčný prototyp.** Prototyp na breadboarde zmeria referenciu čistého papierika a potom vzorku a výsledok ukáže na displeji v % voči referencii (v ukážke 142,7 % pri referencii 841 lx).
+**V skratke:** Blotly je lacný merač mastnoty vlasov. Zmatňujúci papierik z vlasov nasaje maz, LED ho presvieti a svetelný senzor zmeria, koľko svetla prešlo. Čím viac mazu, tým viac svetla. Číslo ukáže displej. **Prototyp funguje**, môžete si ho pozrieť na videu. Skrinku a odberník vzorky si môže každý vytlačiť na 3D tlačiarni a elektroniku zložiť z bežných súčiastok za približne 30 €.
 
 [![Ukážka merania](./img/demo-strip.jpg)](./video/blotly-demo.mp4)
 
 ▶ [Video: celý postup merania (22 s)](./video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](./video/blotly-start.mp4)
 
 - [Prezentácia / Slides](./presentation/index.md)
-- [Plagát projektu (PDF)](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/poster/blotly.pdf)
-- [SDLC – vývoj podľa fáz](./projects/sdlc/index.md)
-- [Študentské deliverables](./students/index.md)
-- [3D model a zdrojový kód](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/hardware)
-- [GitHub repozitár](https://github.com/Vilvac003/PRJ-123-Blotly)
+- [SDLC](./projects/sdlc/index.md)
+- [Plagát (PDF)](./files/blotly-poster.pdf)

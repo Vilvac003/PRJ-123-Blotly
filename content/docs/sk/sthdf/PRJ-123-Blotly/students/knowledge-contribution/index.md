@@ -218,7 +218,7 @@ Princíp profesionálneho sebumetra sa dá zopakovať lacno a otvorene. Čitate�
 ## 🌍 Referencie
 - Sebumeter SM 815 (Courage + Khazaka) – profesionálny prístroj s rovnakým princípom
 - Delfin Technologies – SebumScale
-- Repozitár projektu: [https://github.com/Vilvac003/PRJ-123-Blotly](https://github.com/Vilvac003/PRJ-123-Blotly)
+- Prezentácia projektu: [Slides](../../presentation/index.md)
 
 ## Navigácia
 - [↩️ Späť](../index.md)

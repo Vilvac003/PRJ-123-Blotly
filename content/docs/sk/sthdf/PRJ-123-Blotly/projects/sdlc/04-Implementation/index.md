@@ -136,18 +136,20 @@ fm_reserved2: ""
 
 # 04 Implementation
 
+Prototyp je hotový a funguje.
+
 | Časť | Stav |
 |------|------|
-| 3D model (`hardware/model.py`, STL, GLB) | ✅ hotové |
+| 3D model skrinky, kazety a odberníka | ✅ hotové |
 | Súčiastky | ✅ k dispozícii |
 | Zapojenie na breadboarde | ✅ hotové |
-| Firmvér pre ESP32-C3 | ✅ v repozitári (`firmware/`), beží na prototype |
+| Firmvér pre ESP32-C3 | ✅ beží na prototype |
 | Funkčný prototyp (referencia + meranie vzorky) | ✅ funguje, pozri video |
-| Tlač a osadenie do 3D skrinky | ⏳ ďalší krok (model a STL sú hotové) |
+| Tlač a osadenie do 3D skrinky | ⏳ ďalší krok (model je hotový) |
 
 - [Použité technológie](./used-technologies.md)
 - [Postup zostavenia](./setup-instructions.md)
-- [Štruktúra kódu](./code-structure.md)
+- [Štruktúra riešenia](./code-structure.md)
 
 ## Video a fotky
 

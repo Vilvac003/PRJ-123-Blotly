@@ -138,13 +138,9 @@ fm_reserved2: ""
 
 ![Architektúra](../../../img/architecture.svg)
 
-## Komponenty (Enterprise Architect)
+## Komponenty
 
 ![Komponenty](../../../img/ea-architecture.png)
-
-## Digitálne dvojča
-
-![Digitálne dvojča](../../../img/ea-digital-twin.png)
 
 ## Sekvencia jedného merania
 
@@ -174,8 +170,6 @@ Svetelný senzor a OLED zdieľajú rovnakú I²C zbernicu (SDA/SCL).
 OLED a BH1750 sú napájané z 3,3 V. Pin 5 V ide len cez rezistor 100 Ω k bielej LED (spína ju tranzistor 2N2222). Dvojfarebná stavová LED má pre každú farbu rezistor 330 Ω.
 
 ![Úplné zapojenie](../../../img/wiring-breadboard-layout.jpg)
-
-Po krokoch: prvý test (ESP32 a OLED) a druhý test (pridaný BH1750).
 
 ![Prvý test](../../../img/wiring-first-test.jpg)
 

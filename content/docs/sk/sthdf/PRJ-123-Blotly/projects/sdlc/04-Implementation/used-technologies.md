@@ -136,13 +136,12 @@ fm_reserved2: ""
 
 # 🧰 Used Technologies
 
-- **Hardvér:** ESP32-C3 SuperMini, svetelný senzor BH1750 (I²C), biela LED, dvojfarebná stavová LED, OLED 0,96″ (SSD1306/SSD1315, I²C), tranzistor 2N2222
-- **Firmvér:** Arduino (C++) pre ESP32-C3 (ESP32 core od Espressif), knižnice BH1750 (Christopher Laws) a U8g2 (olikraus)
-- **3D modelovanie:** Python, `manifold3d`, `trimesh`, `numpy`
-- **3D tlač:** FDM, PLA alebo PETG, vrstva 0,2 mm
-- **Modelovanie diagramov:** Enterprise Architect (ArchiMate, UML)
+- **Hardvér:** ESP32-C3 SuperMini, svetelný senzor BH1750 (I²C), biela LED, dvojfarebná stavová LED, OLED 0,96″ (I²C), tranzistor 2N2222
+- **Firmvér:** Arduino pre ESP32-C3 s knižnicami BH1750 (Christopher Laws) a U8g2 (olikraus)
+- **3D modelovanie a tlač:** parametrický model, FDM tlač z PLA alebo PETG, vrstva 0,2 mm
+- **Diagramy:** Enterprise Architect (ArchiMate, UML)
 - **Dokumentácia:** Markdown, Docusaurus
-- **Verzovanie:** Git, GitHub ([repozitár](https://github.com/Vilvac003/PRJ-123-Blotly))
+- **Verzovanie:** Git
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

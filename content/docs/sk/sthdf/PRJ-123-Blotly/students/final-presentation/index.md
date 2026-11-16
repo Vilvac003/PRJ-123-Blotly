@@ -148,15 +148,14 @@ fm_reserved2: ""
 2. **Top Level Architecture** – ESP32-C3, LED, svetelný senzor, OLED, tlačidlo
 3. **Solution Architecture** – I²C zbernica, LED cez 2N2222, USB-C
 4. **Analysis** – porovnanie optického, kapacitného a kamerového princípu
-5. **Design** – parametrický 3D model ([`hardware/`](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/hardware)), diagramy v Enterprise Architect
+5. **Design** – parametrický 3D model, diagramy v Enterprise Architect
 6. **Implementation** – zapojenie na breadboarde, firmvér, funkčný prototyp
 7. **Verification & Testing** – referencia 841 lx, vzorka 142,7 %, diagnostika senzora
 8. **Operation** – [používateľská príručka](../../projects/sdlc/08-Documentation/user-guide.md)
 
 ## 🏆 Finálny produkt
-- Repozitár: [https://github.com/Vilvac003/PRJ-123-Blotly](https://github.com/Vilvac003/PRJ-123-Blotly)
 - Slides: [Prezentácia](../../presentation/index.md)
-- Plagát: [`poster/blotly.pdf`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/poster/blotly.pdf)
+- Plagát: [PDF](../../files/blotly-poster.pdf)
 - Fotky a schémy: [Project Outcomes](../project-outcomes/index.md)
 
 | Veličina | Hodnota v ukážke |

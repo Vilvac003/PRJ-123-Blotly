@@ -138,7 +138,7 @@ fm_reserved2: ""
 
 | Úprava | Dôvod | Stav |
 |--------|-------|------|
-| Upraviť 3D model na senzor BH1750 | `model.py` počíta s TSL2591, prototyp používa BH1750 (21×16 mm, vrecko je presne 21 mm) | plánované |
+| Upraviť 3D model na senzor BH1750 | pôvodný model počítal s iným senzorom (TSL2591), prototyp používa BH1750 (21×16 mm, vrecko je presne 21 mm) | plánované |
 | Pridať čiapočku tlačidla | tlačidlo 12×12×4,3 mm | plánované |
 | Prispôsobiť dĺžku pružiny | zvolená pružina 0,8×8,3×60 mm | plánované |
 | Osadiť prototyp do 3D skrinky | prototyp zatiaľ beží na breadboarde | plánované |

@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -136,19 +136,12 @@ fm_reserved2: ""
 
 # 03 Design
 
+Návrh zariadenia: diagramy, zapojenie a displej.
+
+- [Diagramy z Enterprise Architect](./ea-diagrams.md): všetky diagramy na jednom mieste s krátkym vysvetlením
 - [Architektúra a zapojenie](./architecture-diagram.md)
-- [Návrh obrazoviek displeja](./ui-mockups.md)
+- [Obrazovky displeja](./ui-mockups.md)
 - [Dátový model merania](./data-model.md)
-
-## Diagramy z Enterprise Architect
-
-![Business diagram](../../../img/ea-business.png)
-
-![Technologický diagram](../../../img/ea-technology.png)
-
-![Sekvenčný diagram](../../../img/ea-sequence.png)
-
-![Stavový diagram](../../../img/ea-state.png)
 
 ![Rozložený model](../../../img/blotly-exploded.png)
 

@@ -174,8 +174,8 @@ Mastnotu vlasov posudzujeme od oka. Ľudia potom vlasy zbytočne často umývaj�
 - 2–3 minúty Q&A
 
 ## 📊 Podklady
-- Plagát: [`poster/blotly.pdf`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/poster/blotly.pdf)
-- Obrázky: `poster/blotly-hero-assembled.png`, `poster/blotly-hero-exploded.png`
+- Plagát: [PDF](../../files/blotly-poster.pdf)
+- Slides: [Prezentácia](../../presentation/index.md)
 - Demo: [video merania](../../video/blotly-demo.mp4) (22 s)
 
 [![Ukážka merania](../../img/demo-strip.jpg)](../../video/blotly-demo.mp4)

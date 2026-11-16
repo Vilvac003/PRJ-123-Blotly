@@ -164,7 +164,7 @@ fm_reserved2: ""
 - **Meranie:** biela LED (spínaná tranzistorom 2N2222) a digitálny svetelný senzor (I²C) pod meraným papierikom
 - **Zobrazenie:** OLED 0,96″ 128×64, tlačidlo na spustenie merania
 - **Mechanika:** skrinka s optickým tunelom (95×60×34 mm), kazeta s papierikom, pružinový odberník vzorky; všetko z 3D tlače (čierny PLA/PETG)
-- **Model:** parametrický Python skript [`hardware/model.py`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/hardware/model.py)
+- **Model:** parametrický 3D model skrinky, kazety a odberníka
 
 ## 6️⃣ Projektový plán
 - Odhadovaný čas na prácu: TODO x hodín / týždeň
@@ -187,7 +187,7 @@ fm_reserved2: ""
 
 ## 8️⃣ Očakávané výstupy
 - **Dokumentácia:** README, KNIFE článok (Knowledge Contribution), návod na zostavenie
-- **Artefakty:** funkčný prototyp, 3D modely (STL/GLB), firmvér, produktový plagát ([`poster/blotly.pdf`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/poster/blotly.pdf))
+- **Artefakty:** funkčný prototyp, 3D modely (STL/GLB), firmvér, produktový plagát ([PDF](../../files/blotly-poster.pdf))
 
 ## 📚 Kontext
 - Sebumeter SM 815 (Courage + Khazaka), SebumScale (Delfin Technologies)

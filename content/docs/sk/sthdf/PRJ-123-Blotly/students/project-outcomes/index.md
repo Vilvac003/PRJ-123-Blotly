@@ -151,14 +151,14 @@ fm_reserved2: ""
 2. **Top Level Architecture:** mikrokontrolér + LED + svetelný senzor + OLED + tlačidlo.
 3. **Solution Architecture:** ESP32-C3 (I²C zbernica zdieľaná BH1750 a OLED), biela LED spínaná 2N2222, napájanie cez USB-C.
 4. **Analysis:** porovnanie troch princípov (kapacitný, optický, kamerový), zvolený optický.
-5. **Design:** [`hardware/model.py`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/hardware/model.py), STL a GLB, diagramy v [`models/`](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/models).
+5. **Design:** parametrický 3D model, diagramy v Enterprise Architect ([prehľad](../../projects/sdlc/03-Design/ea-diagrams.md)).
 6. **Implementation:** zapojenie na breadboarde, firmvér, funkčný prototyp.
 7. **Verification & Testing:** referencia (841 lx), meranie vzorky (142,7 %), diagnostika senzora. Opakovateľnosť a porovnanie s referenčným prístrojom sú ďalší krok.
 8. **Operation:** [používateľská príručka](../../projects/sdlc/08-Documentation/user-guide.md).
 
 ## 🏆 Finálny produkt
-- Repozitár: [https://github.com/Vilvac003/PRJ-123-Blotly](https://github.com/Vilvac003/PRJ-123-Blotly)
-- Plagát: [`poster/blotly.pdf`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/poster/blotly.pdf)
+- Prezentácia: [Slides](../../presentation/index.md)
+- Plagát: [PDF](../../files/blotly-poster.pdf)
 - Video merania:
 
 [![Ukážka merania](../../img/demo-strip.jpg)](../../video/blotly-demo.mp4)

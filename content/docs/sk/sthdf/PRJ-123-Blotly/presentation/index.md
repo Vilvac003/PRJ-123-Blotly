@@ -136,120 +136,119 @@ fm_reserved2: ""
 
 # PRJ-123 — Presentation
 
+![Odber vzorky papierikom pri koreňoch vlasov](../img/hair-care.jpg)
+
+## Zdravé vlasy začínajú pri pokožke hlavy
+
+Každé vlasy sú iné. Niektoré sa mastia už na druhý deň, iné vydržia aj týždeň. Mnohí z nás ich preto umývajú „pre istotu“ každý deň, alebo naopak čakajú príliš dlho. Pokožka hlavy pritom najlepšie vie, čo potrebuje, len my to nevieme zistiť.
+
+**Blotly** je malý pomocník pri starostlivosti o vlasy. Jednoduchým meraním ukáže, koľko mazu vaša pokožka hlavy práve produkuje, a vy si podľa čísla nastavíte rutinu: kedy umyť, aký šampón vyskúšať a ako zmeny ovplyvňujú vaše vlasy.
+
+- **Poznaj svoje vlasy.** Číslo namiesto odhadu.
+- **Nastav si rutinu.** Sleduj, ako vlasy reagujú na šampón a zmeny v starostlivosti.
+- **Dopraj im presne toľko, koľko treba.** Bez zbytočného umývania a bez zbytočného čakania.
+
+*Blotly je učebný prototyp a nenahrádza lekára ani zdravotnícky prístroj.*
+
 ## Blotly — Umyť dnes? Zmeraj, nehádaj.
 
-![Blotly zostava](../img/blotly-assembled.png)
+| | |
+|---|---|
+| ![Blotly zostava](../img/blotly-assembled.png) | ![Prototyp](../img/real-breadboard-overview.jpg) |
 
-*Stav k 16. 11. 2026: **funkčný prototyp** na breadboarde meria a výsledok zobrazuje na displeji. 3D skrinka je navrhnutá (STL), prototyp zatiaľ beží bez nej.*
+*Viliam Vachan (ST048), Tomáš Majerník (ST039)*
 
-## Ukážka funkčného prototypu
+**V skratke:** Blotly je lacný merač mastnoty vlasov. Zmatňujúci papierik z vlasov nasaje maz, LED ho presvieti a svetelný senzor zmeria, koľko svetla prešlo. Čím viac mazu, tým viac svetla. Číslo ukáže displej. **Prototyp funguje**, môžete si ho pozrieť na videu.
 
-[![Ukážka merania](../img/demo-strip.jpg)](../video/blotly-demo.mp4)
+Kedy ste naposledy váhali, či vlasy už treba umyť? Väčšina z nás to odhaduje podľa pocitu a zvyčajne sa pomýli. My sme sa rozhodli zistiť, či sa dá mastnota vlasov zmerať lacno a doma. Výsledkom je **Blotly**, malé zariadenie, ktoré vám namiesto odhadu ukáže číslo.
 
-▶ [Video: celý postup merania (22 s)](../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../video/blotly-start.mp4)
+▶ [Video merania (22 s)](../video/blotly-demo.mp4)
 
-Firmvér vedie používateľa krok za krokom (texty na displeji):
+### Popis riešenia
 
-1. Po zapnutí firmvér otestuje LED (červená, zelená, biela) a prečíta I²C zbernicu. Displej zobrazí **„Sebum meter test – Insert CLEAN strip and press button“** a stavová LED svieti na červeno (zatiaľ nie je referencia).
-2. **Prvé stlačenie tlačidla = referencia.** Pri vypnutej a zapnutej bielej LED senzor BH1750 zmeria „dark“ a „lit“ (každé ako priemer z 5 odčítaní), referencia je `lit − dark`. Displej: **„Reference saved 841 lx – Now insert a sample“**, stavová LED sa rozsvieti na zeleno.
-3. **Každé ďalšie stlačenie = vzorka.** Vloží sa papierik so vzorkou a stlačí sa tlačidlo. Displej ukáže „Sample 1 (vs clean)“ a priepustnosť papierika v % voči referencii, v ukážke **142.7 %** (dark 78, lit 1278).
-4. **Dlhé stlačenie (1,5 s)** referenciu zmaže a postup začína odznova.
+Blotly meria, koľko svetla prejde zmatňujúcim papierikom. Čistý papierik je takmer nepriehľadný, ale keď nasaje maz, stane sa priesvitným. Používanie je jednoduché:
 
-Stavová LED: červená = chýba referencia alebo je chyba, zelená = pripravené, oranžová (obe farby) = senzor je presvietený („SATURATED“). Výsledky sa zároveň posielajú do sériového monitora (115200) ako CSV.
+- Do zariadenia vložíme **čistý papierik** a stlačíme tlačidlo. Zariadenie si zapamätá základnú hodnotu (referenciu).
+- Papierikom odoberieme **vzorku z vlasov** alebo pokožky hlavy, vložíme ho a znova stlačíme tlačidlo.
+- Displej ukáže, koľko svetla prešlo oproti čistému papieriku, v **percentách**. Vyššie číslo znamená viac mazu.
+- Dlhým stlačením tlačidla referenciu zmažeme a môžeme začať odznova.
 
-| Veličina | Hodnota v ukážke |
-|----------|------------------|
-| Referencia čistého papierika | 841 lx |
-| Vzorka – dark (LED vypnutá) | 78 |
-| Vzorka – lit (LED zapnutá) | 1278 |
-| Výsledok (priepustnosť) | **142,7 %** (= 100 × (1278 − 78) / 841) |
+![Princíp merania](../img/principle.svg)
 
-Čistý papierik je referencia (100 %). Vyšší výsledok znamená, že papierik prepúšťa viac svetla, teda nasiakol viac mazu.
+### Súčiastky
 
-## Popis riešenia
+| | | |
+|---|---|---|
+| ![ESP32-C3](../img/real-esp32-soldered.jpg) | ![Všetky súčiastky](../img/real-components.jpg) | ![3D diely](../img/blotly-exploded.png) |
+| ESP32-C3 SuperMini s prispájkovanými pinmi | Súčiastky z objednávky | 3D diely skrinky |
 
-Mastnotu vlasov dnes posudzujeme od oka a profesionálne sebumetre (napr. Sebumeter SM 815) sú pre bežného človeka drahé. **Blotly** zopakuje ich princíp lacno a otvorene: zmatňujúci papierik odoberie z vlasov maz a stane sa priesvitným, LED ho presvieti a svetelný senzor zmeria prejdené svetlo.
+- ESP32-C3 SuperMini: „mozog“ zariadenia
+- Senzor BH1750: meria, koľko svetla prešlo papierikom
+- Biela LED a tranzistor 2N2222: presvecujú papierik
+- OLED displej 0,96″ (LaskaKit): 5,25 €
+- Dvojfarebná stavová LED a tlačidlo: ovládanie a stav (tlačidlo 0,08 €)
+- Sada rezistorov 2,90 €, breadboard 1,60 €, prepojovacie káble 2,20 €, tranzistory 2N2222 0,05 €/ks
+- Tlačná pružina do odberníka 1,08 € a zmatňujúce papieriky 2,40 €
+- Čierny filament na 3D tlač skrinky
 
-![Motivácia a hodnota](../img/motivation.svg)
+Spolu nás zariadenie vyšlo na približne **30 €**. Na zobrazenie výsledku stačí displej, počítač nepotrebujeme.
 
-### Motivácia a business diagram
+## Analýza a úvodný návrh
 
-Zainteresované strany, motivačné faktory, cieľ, požiadavky a business proces (ArchiMate, Enterprise Architect).
-
-![Business diagram](../img/ea-business.png)
-
-### Business class diagram
-
-Doménový model: používateľ, meranie, papierik, kazeta a zariadenie (UML trieda, Enterprise Architect).
-
-![Business class diagram](../img/ea-business-class.png)
-
-## Súčiastky
-
-![Súčiastky z objednávky](../img/real-components.jpg)
-
-*Súčiastky pred zapojením: rezistory, tranzistory, tlačidlá, OLED, svetelné senzory, LED, breadboard, prepojovacie káble a ESP32-C3.*
-
-| Časť | Súčiastka | Orientačná cena |
-|------|-----------|-----------------|
-| Riadenie | ESP32-C3 SuperMini | — |
-| Senzor | svetelný senzor BH1750 (I²C) | — |
-| Displej | OLED 0,96″ 128×64 I²C (LaskaKit) | 5,25 € |
-| Osvetlenie | biela LED 5 mm, 3 mm dvojfarebná stavová LED | — |
-| Spínanie LED | tranzistor 2N2222 ×2 | 0,05 €/ks |
-| Rezistory | sada 30 hodnôt × 20 ks (100 Ω, 330 Ω, 1 kΩ) | 2,90 € |
-| Prepojenie | breadboard 830 (1,60 €), prepojovacie káble (2,20 €) | 3,80 € |
-| Ovládanie | tlačidlo 12×12×4,3 mm | 0,08 € |
-| Mechanika | tlačná pružina 0,8×8,3×60 mm (Ložiská ELM) | 1,08 € + poštovné |
-| Spotrebný materiál | zmatňujúce papieriky (Notino) | 2,40 € |
-| Skrutky | 4× M3×8 (veko), 1× M3×10 (čap odberníka) | v železiarstve |
-| 3D tlač | čierny PLA alebo PETG | podľa tlačiarne |
-
-*Ceny sú z nákupného zoznamu a sú orientačné, celkovo vychádza zariadenie približne na ~30 €. Poštovné sa pripočítava zvlášť.*
-
-## Analýza a počiatočný návrh
-
-Porovnali sme tri spôsoby merania mastnoty:
+Na začiatku sme porovnali tri spôsoby, ako mastnotu zmerať:
 
 | Princíp | Náročnosť | Presnosť | Spotrebný materiál |
 |---------|-----------|----------|--------------------|
 | **Optický** (papierik + LED + senzor) | stredná | vysoká, najspoľahlivejší na tuk | áno (papieriky) |
-| Kapacitný / odporový (elektródy) | nízka | nízka až stredná, ruší ho pot a vlhkosť | nie |
-| Kamerový (mikroskop + softvér) | vysoká | stredná, dobré na vizualizáciu | nie |
+| Kapacitný (elektródy na pokožke) | nízka | nízka až stredná, ruší ho pot | nie |
+| Kamerový (mikroskop a softvér) | vysoká | stredná | nie |
 
-Zvolili sme **optický princíp**, lebo je najbližšie profesionálnym prístrojom a dá sa postaviť lacno. Potvrdil sa aj v praxi (pozri ukážku vyššie).
+Vybrali sme **optický princíp**, lebo používa rovnaký nápad ako profesionálne prístroje a vieme ho postaviť lacno.
+
+Zapájali sme postupne, aby sme vedeli, kde je prípadná chyba. Najprv sme rozbehli len ESP32 a displej, potom sme pridali senzor:
+
+| | |
+|---|---|
+| ![Prvý test](../img/wiring-first-test.jpg) | ![Druhý test](../img/wiring-second-test.jpg) |
+| Prvý test: ESP32 a displej | Druhý test: pribudol senzor BH1750 |
+
+Pri jednom z testov sme sa na vlastnej chybe naučili, že program vie ohlásiť, čo je zle zapojené:
+
+![Chyba senzora](../img/real-bh1750-not-found.jpg)
 
 ## Návrh
 
-### Princíp merania
+Ako sme zariadenie navrhli, ukazuje niekoľko diagramov. Zložitejšie diagramy (sekvenčný, stavový a prípady použitia) sú v časti [SDLC](../projects/sdlc/03-Design/ea-diagrams.md).
 
-![Princíp merania](../img/principle.svg)
+### Motivácia a business diagram
+
+Nápad vznikol z jednoduchej otázky: prečo sú prístroje na meranie mastnoty také drahé a prečo si ich nemôžeme postaviť sami? Zistili sme, že princíp je jednoduchý a súčiastky lacné.
+
+![Business diagram](../img/ea-business.png)
+
+![Business class diagram](../img/ea-business-class.png)
+
+Cieľová skupina: bežní ľudia, ktorí chcú vedieť, kedy umyť vlasy, ľudia s citlivou pokožkou hlavy, kaderníctva a kutilovia.
 
 ### Digitálne dvojča
 
-Digitálne dvojča tvorí parametrický 3D model, konfigurácia a namerané údaje. Z modelu sa generujú STL a GLB súbory, podľa ktorých sa vyrobí fyzické zariadenie.
+Digitálne dvojča je virtuálna kópia zariadenia. Tvoria ju 3D model, jeho rozmery a namerané údaje. Podľa 3D modelu sa vyrába skutočná skrinka.
 
 ![Digitálne dvojča](../img/ea-digital-twin.png)
 
 ### Technologický diagram
 
-Komponenty systému a ich rozhrania: ESP32-C3, I²C zbernica, senzor, displej, LED, tlačidlo a skrinka (ArchiMate).
+Diagram ukazuje, ako spolu súvisia súčasti: ESP32-C3 riadi senzor, displej, LED a tlačidlo cez dve spoločné vodiče (I²C) a niekoľko vstupov a výstupov.
 
 ![Technologický diagram](../img/ea-technology.png)
 
 ### Architektúra
 
-![Architektúra Blotly](../img/architecture.svg)
+Elektronika je zapojená na breadboarde. Senzor a displej zdieľajú dva vodiče (SDA a SCL), bielu LED spína tranzistor, aby svietila stabilne.
 
-Komponenty firmvéru a hardvéru (UML komponentový diagram):
+![Zjednodušená architektúra](../img/architecture.svg)
 
-![Architektúra – komponenty](../img/ea-architecture.png)
-
-ESP32-C3 riadi všetko: cez I²C komunikuje so svetelným senzorom a OLED displejom, cez GPIO spína LED a číta tlačidlo. LED je spínaná tranzistorom 2N2222, aby svietila stabilne zo 5 V.
-
-![Spínanie LED](../img/led-driver.svg)
-
-### Zapojenie na breadboarde
+![Zapojenie na breadboarde](../img/wiring-breadboard-layout.jpg)
 
 | Funkcia | Pin ESP32-C3 |
 |---------|--------------|
@@ -262,34 +261,13 @@ ESP32-C3 riadi všetko: cez I²C komunikuje so svetelným senzorom a OLED disple
 
 OLED a BH1750 sú napájané z 3,3 V. Pin 5 V ide len cez rezistor 100 Ω k bielej LED (spína ju tranzistor 2N2222). Dvojfarebná stavová LED má pre každú farbu rezistor 330 Ω.
 
-![Zapojenie na breadboarde](../img/wiring-breadboard-layout.jpg)
+Program v ESP32-C3 sme napísali v Arduine a používa dve hotové knižnice: jednu na čítanie senzora BH1750 a jednu na kreslenie na displej (U8g2). Vedie používateľa pomocou displeja a jedného tlačidla:
 
-Zapájanie prebiehalo po krokoch. Prvý test: len ESP32 a OLED.
-
-![Prvý test – ESP32 a OLED](../img/wiring-first-test.jpg)
-
-Druhý test: pribudol senzor BH1750.
-
-![Druhý test – ESP32, OLED a BH1750](../img/wiring-second-test.jpg)
-
-### Konštrukcia
-
-Všetky diely sú parametricky modelované v Pythone ([`hardware/model.py`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/hardware/model.py)) a tlačia sa z PLA alebo PETG. Skrinka a kazeta sú **čierne**, aby optika zostala svetlotesná.
-
-![Rozložený model](../img/blotly-exploded.png)
-
-| Diel | Účel |
-|------|------|
-| `base_body` (95×60×34 mm) | skrinka s optickým tunelom, otvormi pre OLED, tlačidlo a USB-C |
-| `base_plate` | spodné veko na 4 skrutky M3 |
-| `cassette` (26×56 mm) | nosič papierika s oknom 12×12 mm |
-| `sampler_sleeve`, `sampler_piston` | pružinový odberník, ktorý pritlačí kazetu s rovnakým tlakom |
-
-3D súbory: [STL na tlač](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/hardware/stl), [GLB náhľady](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/hardware/glb).
-
-## Firmvér
-
-Firmvér (Arduino, ESP32-C3) je v repozitári: [`firmware/sebum_meter_test`](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/firmware/sebum_meter_test). Používa knižnice BH1750 a U8g2. Pri každom meraní odčíta senzor 5× so zhasnutou LED („dark“) a 5× so svietiacou LED („lit“) a použije rozdiel. Nastavená je najnižšia citlivosť senzora, aby sa nepresvietil. Výsledky idú aj do sériového monitora ako CSV.
+- **Prvé stlačenie** zmeria čistý papierik (referencia).
+- **Každé ďalšie stlačenie** zmeria vzorku a ukáže výsledok v % voči čistému papieriku.
+- **Dlhé stlačenie** referenciu zmaže.
+- Pri každom meraní program svetlo zmeria päťkrát pri zhasnutej a päťkrát pri svietiacej LED a použije rozdiel. Tak je odčítanie stabilnejšie a okolité svetlo ho neovplyvní.
+- Program upozorní, keď je niečo zle:
 
 | Hlásenie na displeji | Význam |
 |----------------------|--------|
@@ -298,77 +276,83 @@ Firmvér (Arduino, ESP32-C3) je v repozitári: [`firmware/sebum_meter_test`](htt
 | `Too dark – Is the white LED on?` | referencia je príliš tmavá (rozdiel pod 20 lx), skontrolujte bielu LED a tranzistor |
 | `SATURATED – Too much light` | senzor je presvietený, použite väčší rezistor (220 až 470 Ω) k LED |
 
-## Správanie systému
+Komponenty firmvéru a hardvéru ukazuje tento diagram:
 
-Postup merania, komunikácia komponentov a stavy firmvéru sú namodelované v Enterprise Architect a zodpovedajú správaniu prototypu.
+![Architektúra – komponenty](../img/ea-architecture.png)
 
-Aktivitný diagram:
+### Konštrukcia
 
-![Aktivitný diagram](../img/ea-activity.png)
+Skrinku, kazetu a odberník vzorky sme navrhli na 3D tlač. Tlačí sa z čierneho PLA alebo PETG, aby do senzora nešlo cudzie svetlo.
 
-Sekvenčný diagram (jedno meranie):
+| | |
+|---|---|
+| ![Zostavený model](../img/blotly-assembled.png) | ![Rozložený model](../img/blotly-exploded.png) |
+| Zostavený model | Rozložené diely |
 
-![Sekvenčný diagram](../img/ea-sequence.png)
+| Diel | Účel |
+|------|------|
+| Skrinka (95×60×34 mm) | optický tunel, otvory pre displej, tlačidlo a USB-C |
+| Spodné veko | uzatvára skrinku štyrmi skrutkami |
+| Kazeta | nosič papierika s oknom 12×12 mm |
+| Odberník s pružinou | pritlačí kazetu vždy rovnakou silou |
 
-Stavový diagram firmvéru:
-
-![Stavový diagram](../img/ea-state.png)
-
-Prípady použitia:
-
-![Use case diagram](../img/ea-usecase.png)
+![Diely](../img/explode-annotated.png)
 
 ## Verzovanie a workflow
 
-- Zdrojový kód a modely sú v GitHub repozitári [https://github.com/Vilvac003/PRJ-123-Blotly](https://github.com/Vilvac003/PRJ-123-Blotly).
-- Dokumentácia je v Markdowne a publikuje sa cez Docusaurus.
-- Diagramy sú vytvorené v Enterprise Architect. Model je v súbore [`models/PRJ-123-Blotly.qea`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/models/PRJ-123-Blotly.qea).
-- 3D model je generovaný skriptom, takže zmena rozmeru sa premietne do všetkých dielov.
+Pracovali sme s verzovacím nástrojom Git. Dokumentáciu sme písali v Markdowne a zobrazujeme ju cez Docusaurus. Diagramy sme kreslili v Enterprise Architect.
 
 ## Používateľská príručka
 
 ![Postup používania](../img/workflow.svg)
 
-1. **Referencia:** vložte čistý papierik pod LED a stlačte tlačidlo. Displej potvrdí „Reference saved“.
-2. **Odber:** odberníkom pritlačte papierik na vlasy alebo pokožku hlavy.
-3. **Meranie:** vložte papierik so vzorkou a stlačte tlačidlo. LED presvieti papierik a BH1750 zmeria svetlo (každé ďalšie stlačenie je ďalšia vzorka).
-4. **Výsledok:** displej ukáže priepustnosť v % voči čistému papieriku. Vyššie číslo znamená viac mazu.
-5. **Nová referencia:** podržte tlačidlo 1,5 s, referencia sa zmaže.
+1. Zapnite zariadenie. Displej ukáže „Insert CLEAN strip and press button“ a stavová LED svieti na červeno.
+2. Vložte čistý papierik a stlačte tlačidlo. Zariadenie zmeria referenciu a ukáže ju na displeji (u nás 841 lx). LED sa rozsvieti na zeleno.
+3. Odoberte vzorku: papierik pritlačte odberníkom na vlasy alebo pokožku hlavy.
+4. Vložte papierik so vzorkou a stlačte tlačidlo. Displej ukáže výsledok v %.
+   - Každé ďalšie stlačenie je ďalšia vzorka.
+   - Podržaním tlačidla (asi 1,5 s) referenciu zmažete.
+   - Ak svieti oranžová LED a displej hlási „SATURATED“, senzor je presvietený.
 
-Ak firmvér nenájde senzor, vypíše diagnostiku a výzvu na kontrolu zapojenia:
+Postup merania ako aktivitný diagram:
 
-![Diagnostika: BH1750 not found](../img/real-bh1750-not-found.jpg)
+![Aktivitný diagram](../img/ea-activity.png)
 
-## Testovanie
+Ako vyzerá meranie v skutočnosti:
 
-| Test | Výsledok |
-|------|----------|
-| Referencia čistého papierika | ✅ 841 lx |
-| Meranie vzorky | ✅ 142,7 % (dark 78, lit 1278) |
-| Diagnostika chýbajúceho senzora | ✅ „BH1750 not found – Check SDA=6 SCL=7 – VCC=3V3, GND“ |
-| Opakovateľnosť (viac meraní) a porovnanie s referenčným prístrojom | ⏳ ďalší krok |
+[![Ukážka merania](../img/demo-strip.jpg)](../video/blotly-demo.mp4)
+
+▶ [Video: celý postup merania (22 s)](../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../video/blotly-start.mp4)
+
+| Veličina | Hodnota v ukážke |
+|----------|------------------|
+| Referencia čistého papierika | 841 lx |
+| Vzorka – dark (LED vypnutá) | 78 |
+| Vzorka – lit (LED zapnutá) | 1278 |
+| Výsledok (priepustnosť) | **142,7 %** (= 100 × (1278 − 78) / 841) |
+
+Čistý papierik je referencia (100 %). Vyšší výsledok znamená, že papierik prepúšťa viac svetla, teda nasiakol viac mazu.
 
 ## Finálny prototyp
 
-Elektronika je zapojená na breadboarde podľa schémy vyššie (zatiaľ bez 3D skrinky):
+| | |
+|---|---|
+| ![Prototyp](../img/real-breadboard-overview.jpg) | ![Detail zapojenia](../img/real-breadboard-detail.jpg) |
 
-![Zapojený prototyp na breadboarde](../img/real-breadboard-overview.jpg)
+## Závery a budúci vývoj
 
-![Detail zapojenia](../img/real-breadboard-detail.jpg)
+Blotly je zatiaľ prototyp, ale funguje. Čo by sme chceli ešte urobiť:
 
-ESP32-C3 SuperMini s prispájkovanými pinmi:
-
-![ESP32-C3 s prispájkovanými pinmi](../img/real-esp32-soldered.jpg)
-
-Plagát projektu:
+- **Skrinka:** vytlačiť a osadiť zariadenie do skrinky, aby bolo svetlotesné a prenosné.
+- **Opakovateľnosť:** urobiť viac meraní a skontrolovať, či dáva zariadenie rovnaké hodnoty.
+- **Porovnanie s referenčným prístrojom:** zistiť, ako dobre naše percentá zodpovedajú profesionálnemu sebumetru.
+- **Úrovne mastnoty:** podľa nameraných hodnôt určiť hranice pre suché, normálne a mastné vlasy.
+- **Bezdrôtové pripojenie a aplikácia:** ESP32-C3 má Wi-Fi aj Bluetooth, takže by sa výsledky dali posielať do mobilu a ukladať do histórie.
+- **Rôzne vlasy a papieriky:** otestovať ďalšie typy vlasov a papierikov.
 
 ![Plagát Blotly](../img/poster-preview.png)
 
-## Záver a budúci vývoj
-
-- **Hotové:** princíp, 3D model, výber súčiastok, funkčný prototyp na breadboarde s firmvérom, ukážkové meranie, diagramy, dokumentácia, plagát.
-- **Ďalší krok:** osadenie do vytlačenej 3D skrinky, viac meraní (opakovateľnosť) a porovnanie s referenčným prístrojom.
-- **Nápady do budúcna:** ukladanie histórie meraní, mobilná aplikácia, rozlíšenie úrovní (suché / normálne / mastné) podľa nameraných percent.
+[Stiahnuť plagát (PDF)](../files/blotly-poster.pdf)
 
 ---
 **Navigation:** [🏠 Home](../index.md) · [SDLC](../projects/sdlc/index.md)

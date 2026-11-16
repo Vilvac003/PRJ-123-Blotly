@@ -136,16 +136,18 @@ fm_reserved2: ""
 
 # 🧭 Project Summary – SDLC v9 (Full Lifecycle)
 
-Vývoj **Blotly** podľa 9 etáp SDLC. Prototyp je funkčný, pri každej etape je uvedený jej stav.
+**V skratke:** Blotly je lacný merač mastnoty vlasov. Zmatňujúci papierik z vlasov nasaje maz, LED ho presvieti a svetelný senzor zmeria, koľko svetla prešlo. Čím viac mazu, tým viac svetla. Číslo ukáže displej. **Prototyp funguje**, môžete si ho pozrieť na videu.
+
+Táto časť je **technická dokumentácia**: požiadavky, analýza, návrh vrátane diagramov z Enterprise Architect, implementácia, testy a nasadenie. Jednoduché vysvetlenie s obrázkami je v [prezentácii](../../presentation/index.md).
 
 | Etapa | Stav |
 |-------|------|
 | [1. Requirements](./01-Requirements/index.md) | ✅ hotové |
 | [2. Analysis](./02-Analysis/index.md) | ✅ hotové (porovnanie princípov) |
-| [3. Design](./03-Design/index.md) | ✅ hotové (EA diagramy, 3D model, zapojenie) |
-| [4. Implementation](./04-Implementation/index.md) | ✅ funkčný prototyp na breadboarde |
+| [3. Design](./03-Design/index.md) | ✅ hotové (diagramy, 3D model, zapojenie) |
+| [4. Implementation](./04-Implementation/index.md) | ✅ funkčný prototyp |
 | [5. Testing](./05-Testing/index.md) | ✅ základný funkčný test, ďalšie testy plánované |
-| [6. Deployment](./06-Deployment/index.md) | ✅ video, repozitár, plagát |
+| [6. Deployment](./06-Deployment/index.md) | ✅ video, plagát |
 | [7. Maintenance](./07-Maintenance/index.md) | 🔄 zoznam vylepšení |
 | [8. Documentation](./08-Documentation/index.md) | ✅ hotové |
 | [9. Change Management](./09-ChangeManagement/index.md) | ✅ záznam zmien |

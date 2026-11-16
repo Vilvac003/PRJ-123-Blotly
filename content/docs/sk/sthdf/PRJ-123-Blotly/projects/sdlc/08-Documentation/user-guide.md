@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -138,11 +138,15 @@ fm_reserved2: ""
 
 ![Postup](../../../img/workflow.svg)
 
-1. **Pripravte papierik.** Do kazety vložte čistý zmatňujúci papierik.
-2. **Odoberte vzorku.** Odberníkom pritlačte kazetu na vlasy alebo pokožku hlavy.
-3. **Vložte kazetu.** Zasuňte ju do tunela na prednej strane.
-4. **Merajte.** Stlačte tlačidlo a počkajte na výsledok.
-5. **Prečítajte výsledok** na displeji.
+1. **Referencia.** Vložte čistý papierik pod LED a stlačte tlačidlo. Displej potvrdí „Reference saved“ a ukáže hodnotu referencie.
+2. **Odber vzorky.** Odberníkom pritlačte papierik na vlasy alebo pokožku hlavy.
+3. **Meranie.** Vložte papierik so vzorkou a stlačte tlačidlo. LED ho presvieti a senzor zmeria svetlo. Každé ďalšie stlačenie je ďalšia vzorka.
+4. **Výsledok.** Displej ukáže priepustnosť v % voči čistému papieriku. Vyššie číslo znamená viac mazu.
+5. **Nová referencia.** Podržte tlačidlo 1,5 s, referencia sa zmaže.
+
+[![Ukážka merania](../../../img/demo-strip.jpg)](../../../video/blotly-demo.mp4)
+
+▶ [Video: celý postup merania (22 s)](../../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../../video/blotly-start.mp4)
 
 ![Aktivitný diagram](../../../img/ea-activity.png)
 

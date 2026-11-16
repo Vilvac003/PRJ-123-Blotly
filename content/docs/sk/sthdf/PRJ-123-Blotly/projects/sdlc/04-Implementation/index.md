@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -139,24 +139,27 @@ fm_reserved2: ""
 | Časť | Stav |
 |------|------|
 | 3D model (`hardware/model.py`, STL, GLB) | ✅ hotové |
-| Nákup súčiastok | ✅ súčiastky sú k dispozícii (foto nižšie) |
-| Zapojenie na breadboarde | ✅ hotové (foto nižšie) |
-| Tlač a zostavenie skrinky | ⏳ TODO |
-| Firmvér pre ESP32-C3 | ⏳ TODO |
+| Súčiastky | ✅ k dispozícii |
+| Zapojenie na breadboarde | ✅ hotové |
+| Firmvér pre ESP32-C3 | ✅ v repozitári (`firmware/`), beží na prototype |
+| Funkčný prototyp (referencia + meranie vzorky) | ✅ funguje, pozri video |
+| Tlač a osadenie do 3D skrinky | ⏳ ďalší krok (model a STL sú hotové) |
 
 - [Použité technológie](./used-technologies.md)
 - [Postup zostavenia](./setup-instructions.md)
 - [Štruktúra kódu](./code-structure.md)
 
-## Fotky
+## Video a fotky
+
+[![Ukážka merania](../../../img/demo-strip.jpg)](../../../video/blotly-demo.mp4)
+
+▶ [Video: celý postup merania (22 s)](../../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../../video/blotly-start.mp4)
 
 ![Zapojený prototyp](../../../img/real-breadboard-overview.jpg)
 
 ![Detail zapojenia](../../../img/real-breadboard-detail.jpg)
 
 ![ESP32-C3 s prispájkovanými pinmi](../../../img/real-esp32-soldered.jpg)
-
-![Súčiastky](../../../img/real-components.jpg)
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

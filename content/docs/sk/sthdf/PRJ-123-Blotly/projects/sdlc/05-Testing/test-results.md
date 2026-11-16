@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -136,11 +136,29 @@ fm_reserved2: ""
 
 # 📊 Test Results
 
-Zatiaľ žiadne výsledky, prototyp ešte nie je zostavený.
+## Ukážkové meranie (T1, T2)
 
-| ID | Výsledok | Poznámka |
-|----|----------|----------|
-| T1 až T6 | TODO | |
+[![Ukážka merania](../../../img/demo-strip.jpg)](../../../video/blotly-demo.mp4)
+
+▶ [Video: celý postup merania (22 s)](../../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../../video/blotly-start.mp4)
+
+| Veličina | Hodnota v ukážke |
+|----------|------------------|
+| Referencia čistého papierika | 841 lx |
+| Vzorka – dark (LED vypnutá) | 78 |
+| Vzorka – lit (LED zapnutá) | 1278 |
+| Výsledok (priepustnosť) | **142,7 %** (= 100 × (1278 − 78) / 841) |
+
+Čistý papierik je referencia (100 %). Vyšší výsledok znamená, že papierik prepúšťa viac svetla, teda nasiakol viac mazu.
+
+## Diagnostika chýbajúceho senzora (T3)
+
+Pri odpojenom alebo zle zapojenom BH1750 firmvér vypíše výzvu na kontrolu zapojenia:
+
+![BH1750 not found](../../../img/real-bh1750-not-found.jpg)
+
+## Ďalšie testy
+Opakovateľnosť (T4), svetlotesnosť skrinky (T5) a rozlíšenie čistých a mastných vlasov (T6) sa vykonajú po osadení do skrinky. Výsledky sa doplnia sem.
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

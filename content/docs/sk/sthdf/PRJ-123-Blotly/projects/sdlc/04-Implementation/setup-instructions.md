@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -148,28 +148,54 @@ Hotové STL sú aj priamo v [`hardware/stl`](https://github.com/Vilvac003/PRJ-12
 - `base_body` a `cassette` tlačte **čiernym** filamentom.
 - `base_body` tlačte hore nohami, `sampler_sleeve` čiapočkou nadol a `sampler_piston` pätou nadol.
 
-## 3. Zostavenie
-1. Vložte svetelný senzor do vrecka pod optickým tunelom a LED do vývrtu nad tunelom.
-2. Zapojte LED cez tranzistor podľa [schémy](../03-Design/architecture-diagram.md).
-3. Pripojte OLED a senzor na spoločnú I²C zbernicu.
-4. Osaďte tlačidlo a stavovú LED.
-5. Uzatvorte veko 4 skrutkami M3×8.
-6. Do odberníka vložte pružinu a zaistite piest čapom (skrutka M3).
+## 3. Zapojenie na breadboarde
+Zapájajte po krokoch a po každom kroku si overte, že displej funguje.
 
-## 4. Zapojenie na breadboarde
+**Krok 1 – ESP32-C3 a OLED (kroky 1 až 16):**
 
-Zapájajte po krokoch, začnite jednoduchým testom len s ESP32-C3 a OLED (kroky 1 až 16):
+![Prvý test](../../../img/wiring-first-test.jpg)
 
-![Prvý test – ESP32 a OLED](../../../img/wiring-first-test.jpg)
+**Krok 2 – pridajte senzor BH1750 (kroky 17 a 18):**
 
-Potom doplňte senzor, tranzistor s LED, stavovú LED a tlačidlo podľa úplnej schémy:
+![Druhý test](../../../img/wiring-second-test.jpg)
+
+**Krok 3 – úplné zapojenie** (tranzistor s bielou LED, stavová LED, tlačidlo):
 
 ![Úplné zapojenie](../../../img/wiring-breadboard-layout.jpg)
 
-Pri teste papierika držte bielu LED asi 1 cm nad senzorom BH1750 a papierik medzi nimi.
+Čísla pinov:
 
-## 5. Firmvér
-TODO
+| Funkcia | Pin ESP32-C3 |
+|---------|--------------|
+| I²C SDA (BH1750, OLED) | GPIO6 |
+| I²C SCL (BH1750, OLED) | GPIO7 |
+| Biela LED (cez 2N2222) | GPIO4 |
+| Stavová LED – červená | GPIO3 |
+| Stavová LED – zelená | GPIO0 |
+| Tlačidlo | GPIO1 |
+
+OLED a BH1750 sú napájané z 3,3 V. Pin 5 V ide len cez rezistor 100 Ω k bielej LED (spína ju tranzistor 2N2222). Dvojfarebná stavová LED má pre každú farbu rezistor 330 Ω.
+
+Pri chybnom zapojení senzora firmvér vypíše „BH1750 not found – Check SDA=6 SCL=7 – VCC=3V3, GND“.
+
+## 4. Firmvér
+Zdrojový kód: [`firmware/sebum_meter_test`](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/firmware/sebum_meter_test).
+1. V Arduino IDE nainštalujte v Boards Manageri „esp32“ od Espressif a vyberte dosku „ESP32C3 Dev Module“. Zapnite *USB CDC On Boot: Enabled*.
+2. Nainštalujte knižnice „BH1750“ (Christopher Laws) a „U8g2“ (olikraus).
+3. Nahrajte skicu do ESP32-C3 cez USB-C. Ak nahrávanie zlyhá: podržte BOOT, stlačte RESET, pustite BOOT a nahrajte znova.
+4. Otvorte sériový monitor (115200). Firmvér vypíše výsledok I²C skenu a pri meraní riadky CSV.
+5. Po spustení displej zobrazí „Sebum meter test – Insert CLEAN strip and press button“.
+
+## 5. Prvé meranie
+1. Po zapnutí firmvér otestuje LED (červená, zelená, biela) a prečíta I²C zbernicu. Displej zobrazí **„Sebum meter test – Insert CLEAN strip and press button“** a stavová LED svieti na červeno (zatiaľ nie je referencia).
+2. **Prvé stlačenie tlačidla = referencia.** Pri vypnutej a zapnutej bielej LED senzor BH1750 zmeria „dark“ a „lit“ (každé ako priemer z 5 odčítaní), referencia je `lit − dark`. Displej: **„Reference saved 841 lx – Now insert a sample“**, stavová LED sa rozsvieti na zeleno.
+3. **Každé ďalšie stlačenie = vzorka.** Vloží sa papierik so vzorkou a stlačí sa tlačidlo. Displej ukáže „Sample 1 (vs clean)“ a priepustnosť papierika v % voči referencii, v ukážke **142.7 %** (dark 78, lit 1278).
+4. **Dlhé stlačenie (1,5 s)** referenciu zmaže a postup začína odznova.
+
+Stavová LED: červená = chýba referencia alebo je chyba, zelená = pripravené, oranžová (obe farby) = senzor je presvietený („SATURATED“). Výsledky sa zároveň posielajú do sériového monitora (115200) ako CSV.
+
+## 6. Osadenie do skrinky
+Po vytlačení vložte senzor do vrecka pod optickým tunelom, LED do vývrtu nad tunelom a uzatvorte veko 4 skrutkami M3×8. Do odberníka vložte pružinu a zaistite piest čapom (skrutka M3).
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

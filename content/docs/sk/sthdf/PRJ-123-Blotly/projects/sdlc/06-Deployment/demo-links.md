@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -136,10 +136,14 @@ fm_reserved2: ""
 
 # 🔗 Demo Links
 
+[![Ukážka merania](../../../img/demo-strip.jpg)](../../../video/blotly-demo.mp4)
+
+▶ [Video: celý postup merania (22 s)](../../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../../video/blotly-start.mp4)
+
 - GitHub repozitár: [https://github.com/Vilvac003/PRJ-123-Blotly](https://github.com/Vilvac003/PRJ-123-Blotly)
 - Plagát: [`poster/blotly.pdf`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/poster/blotly.pdf)
 - 3D modely: [`hardware/`](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/hardware)
-- Video prototypu: TODO
+- Enterprise Architect model: [`models/`](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/models)
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -136,19 +136,23 @@ fm_reserved2: ""
 
 # 🧭 Project Summary – SDLC v9 (Full Lifecycle)
 
-Vývoj **Blotly** podľa 9 etáp SDLC. Pri každej etape je uvedené, čo je hotové a čo ešte zostáva.
+Vývoj **Blotly** podľa 9 etáp SDLC. Prototyp je funkčný, pri každej etape je uvedený jej stav.
 
 | Etapa | Stav |
 |-------|------|
-| [1. Requirements](./01-Requirements/index.md) | ✅ spísané |
-| [2. Analysis](./02-Analysis/index.md) | ✅ porovnanie princípov |
-| [3. Design](./03-Design/index.md) | ✅ architektúra, 3D model |
-| [4. Implementation](./04-Implementation/index.md) | 🔄 model hotový, firmvér TODO |
-| [5. Testing](./05-Testing/index.md) | ⏳ naplánované |
-| [6. Deployment](./06-Deployment/index.md) | ⏳ TODO |
-| [7. Maintenance](./07-Maintenance/index.md) | 🔄 zoznam známych úprav |
-| [8. Documentation](./08-Documentation/index.md) | 🔄 rozpracované |
-| [9. Change Management](./09-ChangeManagement/index.md) | 🔄 záznam zmien |
+| [1. Requirements](./01-Requirements/index.md) | ✅ hotové |
+| [2. Analysis](./02-Analysis/index.md) | ✅ hotové (porovnanie princípov) |
+| [3. Design](./03-Design/index.md) | ✅ hotové (EA diagramy, 3D model, zapojenie) |
+| [4. Implementation](./04-Implementation/index.md) | ✅ funkčný prototyp na breadboarde |
+| [5. Testing](./05-Testing/index.md) | ✅ základný funkčný test, ďalšie testy plánované |
+| [6. Deployment](./06-Deployment/index.md) | ✅ video, repozitár, plagát |
+| [7. Maintenance](./07-Maintenance/index.md) | 🔄 zoznam vylepšení |
+| [8. Documentation](./08-Documentation/index.md) | ✅ hotové |
+| [9. Change Management](./09-ChangeManagement/index.md) | ✅ záznam zmien |
+
+[![Ukážka merania](../../img/demo-strip.jpg)](../../video/blotly-demo.mp4)
+
+▶ [Video: celý postup merania (22 s)](../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../video/blotly-start.mp4)
 
 ---
 **Navigation:** [🏠 Home](../../index.md)

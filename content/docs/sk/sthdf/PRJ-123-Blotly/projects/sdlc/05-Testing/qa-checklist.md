@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -136,13 +136,14 @@ fm_reserved2: ""
 
 # ✅ QA Checklist
 
+- [x] Biela LED svieti pri meraní
+- [x] Stavová LED mení farbu podľa stavu
+- [x] Displej zobrazuje všetky stavy (úvod, referencia, výsledok, chyba senzora)
+- [x] Meranie referencie a vzorky funguje
 - [ ] Skrinka neprepúšťa svetlo
 - [ ] Kazeta sa vsúva a drží polohu
 - [ ] Pružinový odberník drží tlak a nezasekáva sa
-- [ ] LED svieti stabilne
-- [ ] Displej zobrazuje všetky stavy
-- [ ] Meranie je opakovateľné
-- [ ] USB-C napájanie funguje
+- [ ] Meranie je opakovateľné (viac meraní)
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 17:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -156,18 +156,18 @@ Mastnotu vlasov posudzujeme od oka. Ľudia potom vlasy zbytočne často umývaj�
 
 ## 5. Tím
 - **ST048 Viliam Vachan** – vývoj, 3D model, hardvér
-- **ST039 Tomáš Majerník** – TODO rola
-- TODO – prečo sme správny tím
+- **ST039 Tomáš Majerník** – člen tímu
+- Máme funkčný prototyp, otvorený návod a 3D model, takže si ho vie postaviť aj niekto iný.
 
 ## 6. Call to action
-- TODO – čo potrebujeme (testeri s rôznymi typmi vlasov, spätná väzba na návrh, prístup k referenčnému prístroju na kalibráciu)
+- Hľadáme testerov s rôznymi typmi vlasov, spätnú väzbu na návrh a prístup k referenčnému prístroju na kalibráciu.
 
 ## 🛠️ Štruktúra pitchu
 1. **Problém** – odhad „od oka“ a drahé prístroje
 2. **Riešenie** – Blotly: papierik + svetlo + senzor
 3. **Trh / Kontext** – domáce použitie, kaderníctva, kutilovia
-4. **Tím** – TODO
-5. **Výzva** – TODO
+4. **Tím** – ST039 Tomáš Majerník a ST048 Viliam Vachan
+5. **Výzva** – testeri, spätná väzba a kalibrácia
 
 ## ⏱️ Časovanie
 - Max 5–7 minút na prezentáciu
@@ -176,7 +176,11 @@ Mastnotu vlasov posudzujeme od oka. Ľudia potom vlasy zbytočne často umývaj�
 ## 📊 Podklady
 - Plagát: [`poster/blotly.pdf`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/poster/blotly.pdf)
 - Obrázky: `poster/blotly-hero-assembled.png`, `poster/blotly-hero-exploded.png`
-- 1 demo / ukážka výsledku: TODO (po zostavení prototypu)
+- Demo: [video merania](../../video/blotly-demo.mp4) (22 s)
+
+[![Ukážka merania](../../img/demo-strip.jpg)](../../video/blotly-demo.mp4)
+
+▶ [Video: celý postup merania (22 s)](../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../video/blotly-start.mp4)
 
 ## 🧭 Tipy
 - Menej textu, viac vizualizácií

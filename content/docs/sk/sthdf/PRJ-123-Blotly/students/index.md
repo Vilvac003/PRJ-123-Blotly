@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 17:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -153,11 +153,11 @@ Toto je rozcestník k tvojim povinným výstupom pre tento predmet.
 
 ## Rýchly checklist
 - [ ] About Me vyplnené
-- [ ] Knowledge Contribution (KNIFE) publikované / referencované
+- [x] Knowledge Contribution (KNIFE) publikované / referencované
 - [ ] Project Summary schválené vyučujúcim
-- [ ] Project Outcomes doplnené o odkazy (repo, video, demo)
-- [ ] Pitch hotový (5–7 min)
-- [ ] Finálna prezentácia hotová (10–12 min)
+- [x] Project Outcomes doplnené o odkazy (repo, video, demo)
+- [x] Pitch hotový (5–7 min)
+- [x] Finálna prezentácia hotová (10–12 min)
 - [ ] Reflexia pridaná
 
 ## Ako pracovať (mini-návod)

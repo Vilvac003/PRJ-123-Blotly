@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -136,16 +136,17 @@ fm_reserved2: ""
 
 # 🗄️ Data Model
 
-Blotly nepoužíva databázu. Pri jednom meraní vznikajú tieto údaje:
+Blotly nepoužíva databázu. Pri meraní vznikajú tieto údaje:
 
 | Údaj | Popis |
 |------|-------|
-| `ref` | hodnota senzora pre čistý papierik (referencia) |
-| `raw` | hodnota senzora pre papierik so vzorkou |
-| `level` | úroveň mastnoty vypočítaná z rozdielu `raw − ref` |
-| `class` | suché / normálne / mastné podľa prahov |
+| `ref` | referencia čistého papierika (v ukážke 841 lx) |
+| `dark` | hodnota senzora pri zhasnutej LED (vzorka) |
+| `lit` | hodnota senzora pri svietiacej LED (vzorka) |
+| `net` | `lit − dark`, čistý signál LED (každé z `dark` a `lit` je priemer z 5 odčítaní) |
+| `percent` | priepustnosť `100 · net / ref` v % voči čistému papieriku |
 
-Prahy a prepočet sa určia pri kalibrácii (TODO).
+Referencia `ref` je `net` čistého papierika. V ukážke: `100 · (1278 − 78) / 841 = 142,7 %`. Firmvér posiela každé meranie aj do sériového monitora ako CSV: `time_ms,type,dark_lx,lit_lx,net_lx,transmittance_pct`.
 
 ![Business class diagram](../../../img/ea-business-class.png)
 

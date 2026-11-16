@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 17:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -136,29 +136,41 @@ fm_reserved2: ""
 
 # 🎬 Final Presentation
 
-> Podklady sa dopĺňajú po dokončení prototypu. Pozri [Project Outcomes](../project-outcomes/index.md).
-
 ## 🔖 Stav projektu
-- TODO – aktualizovať po zostavení a testoch
+**Funkčný prototyp** meria referenciu čistého papierika a vzorku a výsledok ukazuje na displeji v % voči referencii.
+
+[![Ukážka merania](../../img/demo-strip.jpg)](../../video/blotly-demo.mp4)
+
+▶ [Video: celý postup merania (22 s)](../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../video/blotly-start.mp4)
 
 ## 🧩 Výstupy podľa SDLC / V-modelu
 1. **Business požiadavky** – lacný merač mastnoty vlasov
-2. **Top Level Architecture** – ESP32-C3, LED, svetelný senzor, OLED, svetlotesná skrinka
+2. **Top Level Architecture** – ESP32-C3, LED, svetelný senzor, OLED, tlačidlo
 3. **Solution Architecture** – I²C zbernica, LED cez 2N2222, USB-C
 4. **Analysis** – porovnanie optického, kapacitného a kamerového princípu
-5. **Design** – parametrický 3D model ([`hardware/`](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/hardware))
-6. **Implementation** – TODO
-7. **Verification & Testing** – TODO
-8. **Operation** – TODO
+5. **Design** – parametrický 3D model ([`hardware/`](https://github.com/Vilvac003/PRJ-123-Blotly/tree/main/hardware)), diagramy v Enterprise Architect
+6. **Implementation** – zapojenie na breadboarde, firmvér, funkčný prototyp
+7. **Verification & Testing** – referencia 841 lx, vzorka 142,7 %, diagnostika senzora
+8. **Operation** – [používateľská príručka](../../projects/sdlc/08-Documentation/user-guide.md)
 
 ## 🏆 Finálny produkt
 - Repozitár: [https://github.com/Vilvac003/PRJ-123-Blotly](https://github.com/Vilvac003/PRJ-123-Blotly)
+- Slides: [Prezentácia](../../presentation/index.md)
 - Plagát: [`poster/blotly.pdf`](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/poster/blotly.pdf)
-- Fotky zapojeného prototypu: pozri [Project Outcomes](../project-outcomes/index.md)
-- Demo / video: TODO
+- Fotky a schémy: [Project Outcomes](../project-outcomes/index.md)
+
+| Veličina | Hodnota v ukážke |
+|----------|------------------|
+| Referencia čistého papierika | 841 lx |
+| Vzorka – dark (LED vypnutá) | 78 |
+| Vzorka – lit (LED zapnutá) | 1278 |
+| Výsledok (priepustnosť) | **142,7 %** (= 100 × (1278 − 78) / 841) |
+
+Čistý papierik je referencia (100 %). Vyšší výsledok znamená, že papierik prepúšťa viac svetla, teda nasiakol viac mazu.
 
 ## 🧭 Porovnanie s Project Summary
-- TODO – plán vs. skutočnosť po dokončení
+- Plán: funkčný prototyp, prezentácia a dokumentácia do januára.
+- Skutočnosť: funkčný prototyp na breadboarde s firmvérom je hotový, dokumentácia aj prezentácia sú hotové. Zostáva osadenie do 3D skrinky a overenie opakovateľnosti.
 
 ## ⏱️ Časovanie
 - 10–12 minút prezentácia + Q&A

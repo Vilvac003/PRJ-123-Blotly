@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -136,7 +136,7 @@ fm_reserved2: ""
 
 # 05 Testing
 
-Testovanie sa začne po zostavení prototypu.
+Základný funkčný test prototypu je hotový a zdokumentovaný. Ďalšie testy (opakovateľnosť, porovnanie s referenčným prístrojom) sú naplánované.
 
 - [Testovacie prípady](./test-cases.md)
 - [QA checklist](./qa-checklist.md)

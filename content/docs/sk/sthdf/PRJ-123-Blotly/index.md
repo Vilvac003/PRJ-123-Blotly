@@ -73,10 +73,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,13 +135,19 @@ fm_reserved2: ""
 
 # PRJ-123 — Overview
 
-![Blotly – Vlasy nehádajú. Meraj ich.](./img/blotly-banner.png)
+![Blotly – Umyť dnes? Zmeraj, nehádaj.](./img/blotly-banner.png)
 
-**Blotly — Vlasy nehádajú. Meraj ich.**
+**Blotly — Umyť dnes? Zmeraj, nehádaj.**
 
 *Viliam Vachan (ST048), Tomáš Majerník (ST039)*
 
-Blotly je otvorený merač mastnoty vlasov a pokožky hlavy. Zmatňujúci papierik nasaje maz, biela LED ho presvieti a svetelný senzor zmeria, koľko svetla prešlo. Čím mastnejší papierik, tým viac svetla, a výsledok sa zobrazí na OLED displeji. Skrinku aj odberník vzorky si môže každý vytlačiť na 3D tlačiarni a elektroniku zložiť z bežne dostupných súčiastok (orientačne ~30 €).
+Blotly je otvorený merač mastnoty vlasov a pokožky hlavy. Zmatňujúci papierik nasaje maz, biela LED ho presvieti a svetelný senzor zmeria, koľko svetla prešlo. Čím mastnejší papierik, tým viac svetla. Skrinku aj odberník vzorky si môže každý vytlačiť na 3D tlačiarni a elektroniku zložiť z bežne dostupných súčiastok (orientačne ~30 €).
+
+**Stav: funkčný prototyp.** Prototyp na breadboarde zmeria referenciu čistého papierika a potom vzorku a výsledok ukáže na displeji v % voči referencii (v ukážke 142,7 % pri referencii 841 lx).
+
+[![Ukážka merania](./img/demo-strip.jpg)](./video/blotly-demo.mp4)
+
+▶ [Video: celý postup merania (22 s)](./video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](./video/blotly-start.mp4)
 
 - [Prezentácia / Slides](./presentation/index.md)
 - [Plagát projektu (PDF)](https://github.com/Vilvac003/PRJ-123-Blotly/blob/main/poster/blotly.pdf)

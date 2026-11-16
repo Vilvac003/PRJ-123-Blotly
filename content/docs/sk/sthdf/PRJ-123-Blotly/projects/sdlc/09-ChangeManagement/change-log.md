@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -141,7 +141,9 @@ fm_reserved2: ""
 | 2026-09-20 | Prieskum princípov, výber optického merania |
 | 2026-09-28 | Prvá verzia 3D modelu (STL, GLB) |
 | 2026-10 | Výber súčiastok a dodávateľov |
-| 2026-11-02 | Založený repozitár, doplnená dokumentácia, plagát Blotly |
+| 2026-11-02 | Založený repozitár, dokumentácia, plagát Blotly |
+| 2026-11-09 | Zapojenie elektroniky na breadboarde, fotky a schémy |
+| 2026-11-16 | Funkčný prototyp s firmvérom, ukážkové meranie (video), diagramy upravené podľa skutočného správania, nový plagát |
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

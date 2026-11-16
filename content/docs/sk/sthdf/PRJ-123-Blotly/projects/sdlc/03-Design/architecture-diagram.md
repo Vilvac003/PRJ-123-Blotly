@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -173,8 +173,13 @@ Svetelný senzor a OLED zdieľajú rovnakú I²C zbernicu (SDA/SCL).
 
 OLED a BH1750 sú napájané z 3,3 V. Pin 5 V ide len cez rezistor 100 Ω k bielej LED (spína ju tranzistor 2N2222). Dvojfarebná stavová LED má pre každú farbu rezistor 330 Ω.
 
-![Zapojenie na breadboarde](../../../img/wiring-breadboard-layout.jpg)
+![Úplné zapojenie](../../../img/wiring-breadboard-layout.jpg)
 
+Po krokoch: prvý test (ESP32 a OLED) a druhý test (pridaný BH1750).
+
+![Prvý test](../../../img/wiring-first-test.jpg)
+
+![Druhý test](../../../img/wiring-second-test.jpg)
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

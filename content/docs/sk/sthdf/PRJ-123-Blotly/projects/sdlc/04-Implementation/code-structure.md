@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -142,12 +142,16 @@ hardware/
 ├── stl/          diely pripravené na tlač
 ├── glb/          3D náhľady zostavy a rozloženia
 └── README.md
+firmware/
+└── sebum_meter_test/   firmvér pre ESP32-C3 (Arduino)
+models/           Enterprise Architect model (.qea)
 poster/           plagát a obrázky
-content/docs/     dokumentácia
-firmware/         TODO – firmvér pre ESP32-C3
+content/docs/     dokumentácia, obrázky a videá
 ```
 
 `model.py` obsahuje funkcie `base_body()`, `base_plate()`, `cassette()`, `sampler_sleeve()` a `sampler_piston()`. Rozmery sú na začiatku súboru ako parametre.
+
+Firmvér (`firmware/sebum_meter_test/sebum_meter_test.ino`) je jednoduchý stavový automat riadený jedným tlačidlom: inicializácia (kontrola senzora a displeja), čakanie na čistý pásik, meranie referencie, čakanie na vzorku, meranie vzorky a zobrazenie výsledku (pozri [stavový diagram](../03-Design/architecture-diagram.md)). Dlhé stlačenie (1,5 s) referenciu zmaže.
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

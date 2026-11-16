@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 17:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -145,16 +145,14 @@ fm_reserved2: ""
 
 | ST ID | Meno | Rola v tíme | Kompetencie |
 |-------|------|-------------|-------------|
-| ST039 | Tomáš Majerník | TODO – rola | TODO |
-| ST048 | Viliam Vachan | TODO – rola (vývoj, 3D model, hardvér) | 3D modelovanie, hardvér, dokumentácia |
+| ST039 | Tomáš Majerník | člen tímu | — |
+| ST048 | Viliam Vachan | vedúci projektu, vývoj | 3D modelovanie, hardvér, dokumentácia |
 
-*(Rozdelenie rolí a kompetencií doplniť spolu s Tomášom.)*
 
 ## 3️⃣ Motivácia tímu
 - Mastnotu vlasov dnes posudzujeme od oka, čo vedie k zbytočnému častému umývaniu alebo k nevhodnej starostlivosti.
 - Profesionálne prístroje sú pre bežného človeka drahé a nedostupné.
 - Projekt spája elektroniku, 3D tlač a návrh produktu, takže je vhodný na učenie.
-- TODO – doplniť osobnú motiváciu
 
 ## 4️⃣ Cieľ a pridaná hodnota projektu
 - **Finálny cieľ:** funkčný prototyp, ktorý zmeria úroveň mastnoty, a otvorený návod s 3D modelmi a kódom.
@@ -170,18 +168,18 @@ fm_reserved2: ""
 
 ## 6️⃣ Projektový plán
 - Odhadovaný čas na prácu: TODO x hodín / týždeň
-- Predpokladaný stav v čase prezentácie: **funkčný prototyp**
+- Stav v čase prezentácie: **funkčný prototyp** (dosiahnutý)
 - Hlavné míľniky:
   - [x] Príprava (výber princípu, 3D model, zoznam súčiastok)
-  - [ ] Implementácia (objednanie dielov, tlač, zostavenie, firmvér)
-  - [ ] Testovanie (referencia, kalibrácia, opakovateľnosť)
-  - [ ] Prezentácia
+  - [x] Implementácia (súčiastky, zapojenie, firmvér, funkčný prototyp)
+  - [x] Testovanie (základný funkčný test, referencia a meranie vzorky)
+  - [x] Prezentácia (plagát, slides, video)
 
 ### 📅 Míľniky a výstupy
 - **Do januára dodáme:**
-  - [ ] prototyp
-  - [ ] prezentáciu
-  - [ ] dokumentáciu
+  - [x] prototyp
+  - [x] prezentáciu
+  - [x] dokumentáciu
 
 ## 7️⃣ Zákazník a hodnoty
 - **Používatelia:** ľudia, ktorí chcú vedieť, kedy vlasy naozaj potrebujú umyť; ľudia s mastnou alebo citlivou pokožkou hlavy; kaderníctva a štúdiá; kutilovia a študenti.
@@ -200,7 +198,7 @@ fm_reserved2: ""
 - Presnosť bez kalibrácie voči referenčnému prístroju nie je známa.
 - Rôzne papieriky môžu mať rôznu priepustnosť (nutná referencia pre konkrétny typ).
 - Dostupnosť súčiastok (niektoré položky boli vypredané, napr. OLED v Techfune).
-- Zapojenie používa senzor BH1750, kým 3D model počíta s TSL2591, takže treba upraviť model.
+- Zapojenie používa senzor BH1750, kým 3D model počíta s TSL2591, takže treba upraviť model (pozri zoznam vylepšení).
 
 ## 9️⃣ Reflexia a ďalšie kroky
 - Očakávame, že sa naučíme návrh optického merania, prácu s I²C senzormi a návrh dielov pre 3D tlač.

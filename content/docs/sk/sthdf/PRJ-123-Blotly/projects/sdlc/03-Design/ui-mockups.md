@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "ui mockups"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Návrh obrazoviek Blotly"
+description: "Obrazovky displeja"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -134,11 +134,29 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: PRJ-123-Blotly -->
 
-# 🖼️ UI Mockups
+# 🖼️ UI – obrazovky displeja
 
-![Obrazovky OLED](../../../img/oled-mockups.svg)
+Používateľské rozhranie tvorí jedno tlačidlo, OLED displej a dvojfarebná stavová LED. Obrazovky z reálneho prototypu:
 
-Používateľské rozhranie je jednoduché: jedno tlačidlo a tri stavy displeja (pripravený, meranie, výsledok). Hodnoty a prahy sú zatiaľ ilustračné.
+[![Obrazovky prototypu](../../../img/demo-strip.jpg)](../../../video/blotly-demo.mp4)
+
+| Stav | Text na displeji |
+|------|------------------|
+| Úvod | Sebum meter test / Insert CLEAN strip and press button |
+| Referencia uložená | Reference saved / 841 lx / Now insert a sample |
+| Výsledok | 142.7 % / dark 78 lit 1278 |
+| Chyba senzora | BH1750 not found / Check SDA=6 SCL=7 / VCC=3V3, GND |
+
+Všetky hlásenia firmvéru:
+
+| Hlásenie na displeji | Význam |
+|----------------------|--------|
+| `BH1750 not found – Check SDA=6 SCL=7 – VCC=3V3, GND` | senzor sa pri štarte nenašiel, firmvér sa zastaví |
+| `Sensor error` | chyba čítania senzora |
+| `Too dark – Is the white LED on?` | referencia je príliš tmavá (rozdiel pod 20 lx), skontrolujte bielu LED a tranzistor |
+| `SATURATED – Too much light` | senzor je presvietený, použite väčší rezistor (220 až 470 Ω) k LED |
+
+![Chyba senzora](../../../img/real-bh1750-not-found.jpg)
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

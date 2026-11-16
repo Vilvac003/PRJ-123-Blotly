@@ -1,3 +1,19 @@
+# Blotly – Umyť dnes? Zmeraj, nehádaj.
+
+![Blotly](content/docs/sk/sthdf/PRJ-123-Blotly/img/blotly-banner.png)
+
+**Blotly** je otvorený merač mastnoty vlasov a pokožky hlavy. Zmatňujúci papierik nasaje maz, biela LED ho presvieti a senzor BH1750 zmeria, koľko svetla prešlo. Prototyp je **funkčný**: zmeria referenciu čistého papierika a potom vzorku a výsledok ukáže na displeji v % voči referencii (ukážka: 841 lx → 142,7 %).
+
+[![Ukážka merania](content/docs/sk/sthdf/PRJ-123-Blotly/img/demo-strip.jpg)](content/docs/sk/sthdf/PRJ-123-Blotly/video/blotly-demo.mp4)
+
+- 🎬 [Video merania](content/docs/sk/sthdf/PRJ-123-Blotly/video/blotly-demo.mp4)
+- 📄 [Plagát (PDF)](poster/blotly.pdf)
+- 📚 [Dokumentácia a prezentácia](content/docs/sk/sthdf/PRJ-123-Blotly/index.md)
+- 🧩 [3D model a STL](hardware/) · 📐 [Enterprise Architect model](models/)
+- 👥 Tím: Viliam Vachan, Tomáš Majerník
+
+---
+
 # STHDF class template 2026-2027
 
 Toto je šablóna repozitára pre predmet **Systémové myslenie v IT a digitálna

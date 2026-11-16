@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -136,14 +136,14 @@ fm_reserved2: ""
 
 # 🧪 Test Cases
 
-| ID | Test | Očakávanie |
-|----|------|------------|
-| T1 | Čistý papierik | nízka hodnota, stabilná pri opakovaní |
-| T2 | Papierik s kvapkou jojobového oleja | vyššia hodnota ako pri T1 |
-| T3 | Opakovanie merania (aspoň 5×) | malý rozptyl hodnôt |
-| T4 | Svetlotesnosť (zhasnutá a rozsvietená miestnosť) | rovnaké hodnoty |
-| T5 | Pozícia kazety (vloženie viackrát) | rovnaké hodnoty |
-| T6 | Reálne vlasy (čisté vs. mastné) | rozlíšiteľné úrovne |
+| ID | Test | Očakávanie | Stav |
+|----|------|------------|------|
+| T1 | Referencia čistého papierika | stabilná hodnota referencie | ✅ 841 lx |
+| T2 | Meranie vzorky | výsledok v % voči referencii | ✅ 142,7 % |
+| T3 | Diagnostika chýbajúceho senzora | firmvér ohlási chybu a zapojenie | ✅ „BH1750 not found“ |
+| T4 | Opakovanie merania (aspoň 5×) | malý rozptyl hodnôt | ⏳ plánované |
+| T5 | Svetlotesnosť (skrinka) | rovnaké hodnoty pri zhasnutej aj rozsvietenej miestnosti | ⏳ po osadení do skrinky |
+| T6 | Čisté vs. mastné vlasy | rozlíšiteľné hodnoty | ⏳ plánované |
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

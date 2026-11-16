@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 17:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -154,7 +154,7 @@ Ukázať, ako z lacného svetelného senzora, LED a zmatňujúceho papierika vyr
 1. Zmerať **referenčnú hodnotu** čistého papierika (nulová mastnota).
 2. Papierik v kazete pritlačiť na vlasy/pokožku hlavy (pružinový odberník zabezpečí vždy rovnaký tlak).
 3. Kazetu vsunúť do meracieho tunela a zmerať prejdené svetlo.
-4. Rozdiel oproti referencii prepočítať na úroveň (suché / normálne / mastné).
+4. Výsledok vyjadriť v % voči referencii: `(lit − dark) / ref × 100`.
 
 ---
 
@@ -171,6 +171,36 @@ Ukázať, ako z lacného svetelného senzora, LED a zmatňujúceho papierika vyr
 **Prečo pružina:** Hodnota závisí od toho, koľko mazu papierik nasaje. Konštantný tlak pri odbere robí merania porovnateľné.
 
 **Alternatívy, ktoré sme zvažovali:** kapacitné/odporové meranie priamo na pokožke (rušia ho pot a vlhkosť) a kamera s mikroskopom a spracovaním obrazu (náročnejší softvér). Optická metóda s papierikom bola vybraná ako najspoľahlivejšia na samotný tuk.
+
+## 🔬 Príklad z prototypu
+
+[![Ukážka merania](../../img/demo-strip.jpg)](../../video/blotly-demo.mp4)
+
+▶ [Video: celý postup merania (22 s)](../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../video/blotly-start.mp4)
+
+| Veličina | Hodnota v ukážke |
+|----------|------------------|
+| Referencia čistého papierika | 841 lx |
+| Vzorka – dark (LED vypnutá) | 78 |
+| Vzorka – lit (LED zapnutá) | 1278 |
+| Výsledok | **142,7 %** (= (1278 − 78) / 841) |
+
+Vyšší výsledok znamená, že papierik prepúšťa viac svetla, teda nasiakol viac mazu.
+
+## 🔬 Príklad z prototypu
+
+[![Ukážka merania](../../img/demo-strip.jpg)](../../video/blotly-demo.mp4)
+
+▶ [Video: celý postup merania (22 s)](../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../video/blotly-start.mp4)
+
+| Veličina | Hodnota v ukážke |
+|----------|------------------|
+| Referencia čistého papierika | 841 lx |
+| Vzorka – dark (LED vypnutá) | 78 |
+| Vzorka – lit (LED zapnutá) | 1278 |
+| Výsledok (priepustnosť) | **142,7 %** (= 100 × (1278 − 78) / 841) |
+
+Čistý papierik je referencia (100 %). Vyšší výsledok znamená, že papierik prepúšťa viac svetla, teda nasiakol viac mazu.
 
 ## 💡 Tipy a poznámky
 - Pri stabilnom meraní pomáha spriemerovať viac odčítaní senzora.

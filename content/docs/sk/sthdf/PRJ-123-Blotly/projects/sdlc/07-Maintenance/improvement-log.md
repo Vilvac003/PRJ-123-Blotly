@@ -72,10 +72,10 @@ locale: "sk"
 created: "2026-11-02 16:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-02 18:30"
+modified: "2026-11-16 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "in-progress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -138,12 +138,13 @@ fm_reserved2: ""
 
 | Úprava | Dôvod | Stav |
 |--------|-------|------|
-| Rozšíriť vrecko pre senzor | BH1750 má 21×16 mm a vrecko je presne 21 mm | TODO |
-| Zjednotiť typ senzora | model.py počíta s TSL2591, zapojenie aj nákup používajú BH1750 | TODO |
-| Pridať čiapočku tlačidla | tlačidlo 12×12×4,3 mm | TODO |
-| Prispôsobiť dĺžku pružiny | zvolená pružina 0,8×8,3×60 mm | TODO |
-| Pridať 3 mm stavovú LED do nákupu | je v modeli, nie v nákupnom zozname | TODO |
-| Kalibrácia a prahy | bez nich nie je presnosť známa | TODO |
+| Upraviť 3D model na senzor BH1750 | `model.py` počíta s TSL2591, prototyp používa BH1750 (21×16 mm, vrecko je presne 21 mm) | plánované |
+| Pridať čiapočku tlačidla | tlačidlo 12×12×4,3 mm | plánované |
+| Prispôsobiť dĺžku pružiny | zvolená pružina 0,8×8,3×60 mm | plánované |
+| Osadiť prototyp do 3D skrinky | prototyp zatiaľ beží na breadboarde | plánované |
+| Opakovateľnosť a porovnanie s referenčným prístrojom | overenie presnosti | plánované |
+| Prahy (suché / normálne / mastné) | z nameraných percent | nápad |
+| Ukladanie histórie meraní | sledovanie zmien v čase | nápad |
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

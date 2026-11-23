@@ -148,6 +148,12 @@ Každé vlasy sú iné. Niektoré sa mastia už na druhý deň, iné vydržia aj
 - **Nastav si rutinu.** Sleduj, ako vlasy reagujú na šampón a zmeny v starostlivosti.
 - **Dopraj im presne toľko, koľko treba.** Bez zbytočného umývania a bez zbytočného čakania.
 
+### Dve krajnosti
+
+![Umývanie vlasov príliš často alebo príliš zriedka](../img/dve-krajnosti.jpg)
+
+Pravda je zvyčajne uprostred: umývať vtedy, keď to vaše vlasy naozaj potrebujú. Presne v tom vám Blotly pomôže, lebo namiesto odhadu ukáže číslo.
+
 *Blotly je učebný prototyp a nenahrádza lekára ani zdravotnícky prístroj.*
 
 ## Blotly — Umyť dnes? Zmeraj, nehádaj.

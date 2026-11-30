@@ -136,7 +136,7 @@ fm_reserved2: ""
 
 # 📐 Impact Analysis
 
-Aký dopad má zmena na rozsah, čas, náklady, riziká a kvalitu.
+Najväčšia plánovaná zmena je osadenie prototypu do 3D skrinky. Vyžaduje úpravu 3D modelu pre senzor BH1750 a znova overiť svetlotesnosť a opakovateľnosť merania.
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

@@ -142,7 +142,7 @@ fm_reserved2: ""
 - **Svetlotesnosť:** okolité svetlo nesmie skresľovať meranie.
 - **Opakovateľnosť:** konštantný tlak odberníka a stabilný prúd LED.
 - **Napájanie:** USB-C.
-- **Otvorenosť:** model, kód a dokumentácia verejne v repozitári.
+- **Otvorenosť:** návod, 3D model a zdrojové súbory sú otvorené a dostupné každému.
 - **Bezpečnosť:** s pokožkou prichádza do styku len papierik, nie elektronika.
 - **Obmedzenie:** nejde o zdravotnícky prístroj a nenahrádza klinické meranie.
 

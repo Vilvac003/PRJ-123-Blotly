@@ -138,11 +138,11 @@ fm_reserved2: ""
 
 ## 1. 3D tlač
 - Materiál PLA alebo PETG, vrstva 0,2 mm.
-- Skrinku a kazetu tlačte **čiernym** filamentom, aby optika zostala svetlotesná.
-- Skrinku tlačte hore nohami, puzdro odberníka čiapočkou nadol a piest pätou nadol.
+- Skrinku a kazetu tlač **čiernym** filamentom, aby optika zostala svetlotesná.
+- Skrinku tlač hore nohami, puzdro odberníka čiapočkou nadol a piest pätou nadol.
 
 ## 2. Zapojenie na breadboarde
-Zapájajte po krokoch a po každom kroku si overte, že displej funguje.
+Zapájaj po krokoch a po každom kroku si over, že displej funguje.
 
 **Krok 1 – ESP32-C3 a OLED (kroky 1 až 16):**
 
@@ -181,7 +181,7 @@ Do ESP32-C3 sa nahrá firmvér napísaný v Arduine. Používa knižnice BH1750 
 Stavová LED: červená = chýba referencia alebo je chyba, zelená = pripravené, oranžová (obe farby) = senzor je presvietený („SATURATED“). Výsledky sa zároveň posielajú do sériového monitora (115200) ako CSV.
 
 ## 5. Osadenie do skrinky
-Po vytlačení vložte senzor do vrecka pod optickým tunelom, LED do vývrtu nad tunelom a uzatvorte veko štyrmi skrutkami M3×8. Do odberníka vložte pružinu a zaistite piest čapom (skrutka M3).
+Po vytlačení vlož senzor do vrecka pod optickým tunelom, LED do vývrtu nad tunelom a zatvor veko štyrmi skrutkami M3×8. Do odberníka vlož pružinu a piest zaisti čapom (skrutka M3).
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

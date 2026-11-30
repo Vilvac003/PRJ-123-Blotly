@@ -184,7 +184,7 @@ Mastnotu vlasov posudzujeme od oka. Ľudia potom vlasy zbytočne často umývaj�
 
 ## 🧭 Tipy
 - Menej textu, viac vizualizácií
-- Jedna hlavná myšlienka na slide: „Prestaň hádať, meraj.“
+- Jedna hlavná myšlienka na slide: „Umyť dnes? Zmeraj, nehádaj.“
 
 ## Navigácia
 - [↩️ Späť](../index.md)

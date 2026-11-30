@@ -134,9 +134,9 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: PRJ-123-Blotly -->
 
-# # 09 ChangeManagement
+# 09 Change Management
 
-Riadenie zmien: change log, impact analýza, CR proces.
+Zmeny projektu sú zaznamenané v [zázname zmien](./change-log.md).
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

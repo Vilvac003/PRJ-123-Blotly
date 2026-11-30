@@ -136,7 +136,7 @@ fm_reserved2: ""
 
 # 🚀 Release Procedure
 
-Versioning, tagovanie, CI kroky, rollback plán.
+Blotly je školský prototyp, a preto nemá formálny proces vydávania ani verzie. Aktuálny stav je zdokumentovaný v [prezentácii](../../../presentation/index.md) a na videu.
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

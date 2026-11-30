@@ -136,7 +136,7 @@ fm_reserved2: ""
 
 # 06 Deployment
 
-Funkčný prototyp je zdokumentovaný videom, plagátom a otvoreným repozitárom.
+Funkčný prototyp je zdokumentovaný videom a plagátom.
 
 - [Demo a odkazy](./demo-links.md)
 - [Postup vydania](./release-procedure.md)

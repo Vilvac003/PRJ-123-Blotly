@@ -136,7 +136,16 @@ fm_reserved2: ""
 
 # 🔌 API Reference
 
-Endpointy, payloady, príklady požiadaviek a odpovedí.
+Blotly nemá sieťové API. Jediným dátovým výstupom je sériový port (115200 baud), ktorým zariadenie posiela každé meranie ako riadok vo formáte CSV:
+
+`time_ms,type,dark_lx,lit_lx,net_lx,transmittance_pct`
+
+| Typ riadku | Význam |
+|------------|--------|
+| `ref` | referencia čistého papierika (100 %) |
+| `sample` | vzorka, posledný stĺpec je výsledok v % |
+| `sat` | senzor bol presvietený, výsledok sa nepočíta |
+| `dark` | príliš tmavá referencia, výsledok sa nepočíta |
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

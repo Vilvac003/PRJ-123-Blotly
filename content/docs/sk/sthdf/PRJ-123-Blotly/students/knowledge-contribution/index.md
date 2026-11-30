@@ -164,28 +164,13 @@ Ukázať, ako z lacného svetelného senzora, LED a zmatňujúceho papierika vyr
 - Pred každým meraním odpočítaj referenciu čistého papierika.
 
 ## 📜 Detailný článok
-**Súčiastky prototypu Blotly:** ESP32-C3 SuperMini, digitálny svetelný senzor (I²C), biela LED spínaná tranzistorom 2N2222, OLED displej 0,96″ (I²C), tlačidlo, kazeta a pružinový odberník z 3D tlače.
+**Súčiastky prototypu Blotly:** ESP32-C3 SuperMini, svetelný senzor BH1750 (I²C), biela LED spínaná tranzistorom 2N2222, OLED displej 0,96″ (I²C), tlačidlo, kazeta a pružinový odberník z 3D tlače.
 
 **Prečo svetlotesná skrinka:** Okolité svetlo by zmenilo meranie. Skrinka a kazeta sa preto tlačia z čierneho filamentu a papierik sa presvecuje v úzkom tuneli, aby do senzora išlo len svetlo z vlastnej LED.
 
 **Prečo pružina:** Hodnota závisí od toho, koľko mazu papierik nasaje. Konštantný tlak pri odbere robí merania porovnateľné.
 
 **Alternatívy, ktoré sme zvažovali:** kapacitné/odporové meranie priamo na pokožke (rušia ho pot a vlhkosť) a kamera s mikroskopom a spracovaním obrazu (náročnejší softvér). Optická metóda s papierikom bola vybraná ako najspoľahlivejšia na samotný tuk.
-
-## 🔬 Príklad z prototypu
-
-[![Ukážka merania](../../img/demo-strip.jpg)](../../video/blotly-demo.mp4)
-
-▶ [Video: celý postup merania (22 s)](../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../video/blotly-start.mp4)
-
-| Veličina | Hodnota v ukážke |
-|----------|------------------|
-| Referencia čistého papierika | 841 lx |
-| Vzorka – dark (LED vypnutá) | 78 |
-| Vzorka – lit (LED zapnutá) | 1278 |
-| Výsledok | **142,7 %** (= (1278 − 78) / 841) |
-
-Vyšší výsledok znamená, že papierik prepúšťa viac svetla, teda nasiakol viac mazu.
 
 ## 🔬 Príklad z prototypu
 

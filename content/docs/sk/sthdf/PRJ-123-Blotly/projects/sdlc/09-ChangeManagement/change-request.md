@@ -136,7 +136,7 @@ fm_reserved2: ""
 
 # 🔄 Change Request
 
-Popíš navrhovanú zmenu, dôvod, priority a schvaľovanie.
+Zmeny riešime v dvojčlennom tíme neformálne. Navrhované úpravy sú v [zozname vylepšení](../07-Maintenance/improvement-log.md).
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

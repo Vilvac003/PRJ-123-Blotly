@@ -140,19 +140,30 @@ fm_reserved2: ""
 
 ## Zdravé vlasy začínajú pri pokožke hlavy
 
-Každé vlasy sú iné. Niektoré sa mastia už na druhý deň, iné vydržia aj týždeň. Mnohí z nás ich preto umývajú „pre istotu“ každý deň, alebo naopak čakajú príliš dlho. Pokožka hlavy pritom najlepšie vie, čo potrebuje, len my to nevieme zistiť.
+Každé vlasy sú iné. Niektoré sa mastia už na druhý deň, iné vydržia aj týždeň. Mnohí z nás ich preto umývajú „pre istotu“ každý deň, iní zasa čakajú príliš dlho. Pokožka hlavy pritom najlepšie vie, čo potrebuje, len my to nevieme zistiť.
 
-**Blotly** je malý pomocník pri starostlivosti o vlasy. Jednoduchým meraním ukáže, koľko mazu vaša pokožka hlavy práve produkuje, a vy si podľa čísla nastavíte rutinu: kedy umyť, aký šampón vyskúšať a ako zmeny ovplyvňujú vaše vlasy.
+**Blotly** je malý pomocník pri starostlivosti o vlasy. Jednoduchým meraním ukáže, koľko mazu sa z vlasov a pokožky hlavy dostane na papierik. Podľa čísla si nastavíš rutinu: kedy umyť, aký šampón vyskúšať a ako zmeny ovplyvňujú tvoje vlasy.
 
 - **Poznaj svoje vlasy.** Číslo namiesto odhadu.
 - **Nastav si rutinu.** Sleduj, ako vlasy reagujú na šampón a zmeny v starostlivosti.
 - **Dopraj im presne toľko, koľko treba.** Bez zbytočného umývania a bez zbytočného čakania.
 
-### Dve krajnosti
+### Prečo záleží na správnom umývaní
 
 ![Umývanie vlasov príliš často alebo príliš zriedka](../img/dve-krajnosti.jpg)
 
-Pravda je zvyčajne uprostred: umývať vtedy, keď to vaše vlasy naozaj potrebujú. Presne v tom vám Blotly pomôže, lebo namiesto odhadu ukáže číslo.
+Umývať príliš často aj príliš zriedka môže vlasom a pokožke uškodiť, a každé vlasy potrebujú niečo iné. Správny rytmus je zvyčajne niekde medzi tým: umývať vtedy, keď to tvoje vlasy naozaj potrebujú. Blotly ti k tomu dá číslo namiesto odhadu.
+
+### Na čo sa Blotly používa
+
+- **Rozhodnúť, či už vlasy umyť.** Zmeraj ráno a podľa čísla zistíš, či môžeš s umytím ešte počkať.
+- **Nastaviť si vlastnú rutinu.** Meraj v pravidelných dňoch a uvidíš, ako rýchlo sa tvoje vlasy mastia.
+- **Porovnať šampóny a starostlivosť.** Po zmene šampónu alebo spôsobu umývania sleduj, či sa vlasy mastia pomalšie alebo rýchlejšie.
+- **Všímať si zmeny pokožky hlavy.** Ak sa čísla dlhodobo výrazne menia, môže to byť podnet porozprávať sa s odborníkom.
+- **Ukázať klientovi stav vlasov.** Kaderníctva a štúdiá majú lacnú pomôcku do rozhovoru s klientom.
+- **Učiť sa a stavať.** Kutilovia a študenti sa pri stavbe naučia, ako spolu fungujú senzor, mikrokontrolér a 3D tlač.
+
+Hodnota na displeji je **relatívna**: porovnáva papierik so vzorkou s čistým papierikom, ktorý si zmeral predtým. Zatiaľ nie je kalibrovaná voči profesionálnemu prístroju, preto merania porovnávaj len medzi sebou.
 
 *Blotly je učebný prototyp a nenahrádza lekára ani zdravotnícky prístroj.*
 
@@ -166,7 +177,7 @@ Pravda je zvyčajne uprostred: umývať vtedy, keď to vaše vlasy naozaj potreb
 
 **V skratke:** Blotly je lacný merač mastnoty vlasov. Zmatňujúci papierik z vlasov nasaje maz, LED ho presvieti a svetelný senzor zmeria, koľko svetla prešlo. Čím viac mazu, tým viac svetla. Číslo ukáže displej. **Prototyp funguje**, môžete si ho pozrieť na videu.
 
-Kedy ste naposledy váhali, či vlasy už treba umyť? Väčšina z nás to odhaduje podľa pocitu a zvyčajne sa pomýli. My sme sa rozhodli zistiť, či sa dá mastnota vlasov zmerať lacno a doma. Výsledkom je **Blotly**, malé zariadenie, ktoré vám namiesto odhadu ukáže číslo.
+My sme sa rozhodli zistiť, či sa dá mastnota vlasov zmerať lacno a doma. Výsledkom je malé zariadenie, ktoré namiesto odhadu ukáže číslo.
 
 ▶ [Video merania (22 s)](../video/blotly-demo.mp4)
 
@@ -192,12 +203,21 @@ Blotly meria, koľko svetla prejde zmatňujúcim papierikom. Čistý papierik je
 - Senzor BH1750: meria, koľko svetla prešlo papierikom
 - Biela LED a tranzistor 2N2222: presvecujú papierik
 - OLED displej 0,96″ (LaskaKit): 5,25 €
-- Dvojfarebná stavová LED a tlačidlo: ovládanie a stav (tlačidlo 0,08 €)
+- Tlačidlo (0,08 €) a dvojfarebná stavová LED: ovládanie a hlásenie stavu
 - Sada rezistorov 2,90 €, breadboard 1,60 €, prepojovacie káble 2,20 €, tranzistory 2N2222 0,05 €/ks
 - Tlačná pružina do odberníka 1,08 € a zmatňujúce papieriky 2,40 €
 - Čierny filament na 3D tlač skrinky
 
-Spolu nás zariadenie vyšlo na približne **30 €**. Na zobrazenie výsledku stačí displej, počítač nepotrebujeme.
+Orientačne vychádza zariadenie na približne **30 €**. Na meranie nepotrebujeme počítač, výsledok ukáže displej.
+
+### Použité technológie v skratke
+
+- **ESP32-C3:** malý mikrokontrolér (počítač na čipe), ktorý spúšťa náš program, číta tlačidlo a ovláda LED a displej.
+- **Senzor BH1750:** meria osvetlenie v luxoch (lx). My ním meriame, koľko svetla prešlo papierikom.
+- **I²C:** komunikácia cez dva vodiče (SDA a SCL), na ktoré sa dá pripojiť viac zariadení naraz. Používa ju senzor aj displej.
+- **Tranzistor 2N2222:** elektronický spínač. Cez neho ESP32 zapína a vypína bielu LED, ktorá tak svieti zo 5 V stabilne a dosť jasne.
+- **OLED displej:** malý displej, na ktorom vidno hlásenia a výsledok.
+- **3D tlač (PLA alebo PETG):** z plastu vytlačíme skrinku, kazetu a odberník.
 
 ## Analýza a úvodný návrh
 
@@ -218,7 +238,7 @@ Zapájali sme postupne, aby sme vedeli, kde je prípadná chyba. Najprv sme rozb
 | ![Prvý test](../img/wiring-first-test.jpg) | ![Druhý test](../img/wiring-second-test.jpg) |
 | Prvý test: ESP32 a displej | Druhý test: pribudol senzor BH1750 |
 
-Pri jednom z testov sme sa na vlastnej chybe naučili, že program vie ohlásiť, čo je zle zapojené:
+Pri jednom z testov firmvér ohlásil, že nenašiel senzor („BH1750 not found“) a vypísal, čo treba skontrolovať. Takto vyzerá chyba na displeji:
 
 ![Chyba senzora](../img/real-bh1750-not-found.jpg)
 
@@ -244,7 +264,7 @@ Digitálne dvojča je virtuálna kópia zariadenia. Tvoria ju 3D model, jeho roz
 
 ### Technologický diagram
 
-Diagram ukazuje, ako spolu súvisia súčasti: ESP32-C3 riadi senzor, displej, LED a tlačidlo cez dve spoločné vodiče (I²C) a niekoľko vstupov a výstupov.
+Diagram ukazuje, ako spolu súvisia súčasti. ESP32-C3 komunikuje so senzorom a displejom cez zbernicu I²C, bielu LED a tlačidlo ovláda cez svoje piny (GPIO) a napája sa cez USB-C.
 
 ![Technologický diagram](../img/ea-technology.png)
 
@@ -267,12 +287,12 @@ Elektronika je zapojená na breadboarde. Senzor a displej zdieľajú dva vodiče
 
 OLED a BH1750 sú napájané z 3,3 V. Pin 5 V ide len cez rezistor 100 Ω k bielej LED (spína ju tranzistor 2N2222). Dvojfarebná stavová LED má pre každú farbu rezistor 330 Ω.
 
-Program v ESP32-C3 sme napísali v Arduine a používa dve hotové knižnice: jednu na čítanie senzora BH1750 a jednu na kreslenie na displej (U8g2). Vedie používateľa pomocou displeja a jedného tlačidla:
+Program v ESP32-C3 sme napísali v prostredí Arduino a používa dve hotové knižnice: jednu na čítanie senzora BH1750 a jednu na kreslenie na displej (U8g2). Vedie používateľa pomocou displeja a jedného tlačidla:
 
 - **Prvé stlačenie** zmeria čistý papierik (referencia).
 - **Každé ďalšie stlačenie** zmeria vzorku a ukáže výsledok v % voči čistému papieriku.
 - **Dlhé stlačenie** referenciu zmaže.
-- Pri každom meraní program svetlo zmeria päťkrát pri zhasnutej a päťkrát pri svietiacej LED a použije rozdiel. Tak je odčítanie stabilnejšie a okolité svetlo ho neovplyvní.
+- Pri každom meraní program päťkrát odčíta svetlo pri zhasnutej LED a päťkrát pri svietiacej a použije rozdiel. Odčítanie je tak stabilnejšie a okolité svetlo ho ovplyvňuje menej.
 - Program upozorní, keď je niečo zle:
 
 | Hlásenie na displeji | Význam |
@@ -312,12 +332,12 @@ Pracovali sme s verzovacím nástrojom Git. Dokumentáciu sme písali v Markdown
 
 ![Postup používania](../img/workflow.svg)
 
-1. Zapnite zariadenie. Displej ukáže „Insert CLEAN strip and press button“ a stavová LED svieti na červeno.
-2. Vložte čistý papierik a stlačte tlačidlo. Zariadenie zmeria referenciu a ukáže ju na displeji (u nás 841 lx). LED sa rozsvieti na zeleno.
-3. Odoberte vzorku: papierik pritlačte odberníkom na vlasy alebo pokožku hlavy.
-4. Vložte papierik so vzorkou a stlačte tlačidlo. Displej ukáže výsledok v %.
+1. Zapni zariadenie. Displej ukáže „Insert CLEAN strip and press button“ a stavová LED svieti na červeno.
+2. Vlož čistý papierik a stlač tlačidlo. Zariadenie zmeria referenciu a ukáže ju na displeji (u nás 841 lx). LED sa rozsvieti na zeleno.
+3. Odober vzorku: papierik pritlač odberníkom na vlasy alebo pokožku hlavy.
+4. Vlož papierik so vzorkou a stlač tlačidlo. Displej ukáže výsledok v %.
    - Každé ďalšie stlačenie je ďalšia vzorka.
-   - Podržaním tlačidla (asi 1,5 s) referenciu zmažete.
+   - Podržaním tlačidla (asi 1,5 s) referenciu zmažeš.
    - Ak svieti oranžová LED a displej hlási „SATURATED“, senzor je presvietený.
 
 Postup merania ako aktivitný diagram:
@@ -344,6 +364,8 @@ Ako vyzerá meranie v skutočnosti:
 | | |
 |---|---|
 | ![Prototyp](../img/real-breadboard-overview.jpg) | ![Detail zapojenia](../img/real-breadboard-detail.jpg) |
+
+Prototyp zatiaľ beží na breadboarde, bez 3D skrinky.
 
 ## Závery a budúci vývoj
 

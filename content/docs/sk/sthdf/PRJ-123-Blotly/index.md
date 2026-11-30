@@ -139,19 +139,30 @@ fm_reserved2: ""
 
 ## Zdravé vlasy začínajú pri pokožke hlavy
 
-Každé vlasy sú iné. Niektoré sa mastia už na druhý deň, iné vydržia aj týždeň. Mnohí z nás ich preto umývajú „pre istotu“ každý deň, alebo naopak čakajú príliš dlho. Pokožka hlavy pritom najlepšie vie, čo potrebuje, len my to nevieme zistiť.
+Každé vlasy sú iné. Niektoré sa mastia už na druhý deň, iné vydržia aj týždeň. Mnohí z nás ich preto umývajú „pre istotu“ každý deň, iní zasa čakajú príliš dlho. Pokožka hlavy pritom najlepšie vie, čo potrebuje, len my to nevieme zistiť.
 
-**Blotly** je malý pomocník pri starostlivosti o vlasy. Jednoduchým meraním ukáže, koľko mazu vaša pokožka hlavy práve produkuje, a vy si podľa čísla nastavíte rutinu: kedy umyť, aký šampón vyskúšať a ako zmeny ovplyvňujú vaše vlasy.
+**Blotly** je malý pomocník pri starostlivosti o vlasy. Jednoduchým meraním ukáže, koľko mazu sa z vlasov a pokožky hlavy dostane na papierik. Podľa čísla si nastavíš rutinu: kedy umyť, aký šampón vyskúšať a ako zmeny ovplyvňujú tvoje vlasy.
 
 - **Poznaj svoje vlasy.** Číslo namiesto odhadu.
 - **Nastav si rutinu.** Sleduj, ako vlasy reagujú na šampón a zmeny v starostlivosti.
 - **Dopraj im presne toľko, koľko treba.** Bez zbytočného umývania a bez zbytočného čakania.
 
-### Dve krajnosti
+### Prečo záleží na správnom umývaní
 
 ![Umývanie vlasov príliš často alebo príliš zriedka](./img/dve-krajnosti.jpg)
 
-Pravda je zvyčajne uprostred: umývať vtedy, keď to vaše vlasy naozaj potrebujú. Presne v tom vám Blotly pomôže, lebo namiesto odhadu ukáže číslo.
+Umývať príliš často aj príliš zriedka môže vlasom a pokožke uškodiť, a každé vlasy potrebujú niečo iné. Správny rytmus je zvyčajne niekde medzi tým: umývať vtedy, keď to tvoje vlasy naozaj potrebujú. Blotly ti k tomu dá číslo namiesto odhadu.
+
+### Na čo sa Blotly používa
+
+- **Rozhodnúť, či už vlasy umyť.** Zmeraj ráno a podľa čísla zistíš, či môžeš s umytím ešte počkať.
+- **Nastaviť si vlastnú rutinu.** Meraj v pravidelných dňoch a uvidíš, ako rýchlo sa tvoje vlasy mastia.
+- **Porovnať šampóny a starostlivosť.** Po zmene šampónu alebo spôsobu umývania sleduj, či sa vlasy mastia pomalšie alebo rýchlejšie.
+- **Všímať si zmeny pokožky hlavy.** Ak sa čísla dlhodobo výrazne menia, môže to byť podnet porozprávať sa s odborníkom.
+- **Ukázať klientovi stav vlasov.** Kaderníctva a štúdiá majú lacnú pomôcku do rozhovoru s klientom.
+- **Učiť sa a stavať.** Kutilovia a študenti sa pri stavbe naučia, ako spolu fungujú senzor, mikrokontrolér a 3D tlač.
+
+Hodnota na displeji je **relatívna**: porovnáva papierik so vzorkou s čistým papierikom, ktorý si zmeral predtým. Zatiaľ nie je kalibrovaná voči profesionálnemu prístroju, preto merania porovnávaj len medzi sebou.
 
 *Blotly je učebný prototyp a nenahrádza lekára ani zdravotnícky prístroj.*
 

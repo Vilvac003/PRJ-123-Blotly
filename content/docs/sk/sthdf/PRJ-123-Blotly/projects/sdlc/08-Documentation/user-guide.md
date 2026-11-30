@@ -138,11 +138,11 @@ fm_reserved2: ""
 
 ![Postup](../../../img/workflow.svg)
 
-1. **Referencia.** Vložte čistý papierik pod LED a stlačte tlačidlo. Displej potvrdí „Reference saved“ a ukáže hodnotu referencie.
-2. **Odber vzorky.** Odberníkom pritlačte papierik na vlasy alebo pokožku hlavy.
-3. **Meranie.** Vložte papierik so vzorkou a stlačte tlačidlo. LED ho presvieti a senzor zmeria svetlo. Každé ďalšie stlačenie je ďalšia vzorka.
+1. **Referencia.** Vlož čistý papierik pod LED a stlač tlačidlo. Displej potvrdí „Reference saved“ a ukáže hodnotu referencie.
+2. **Odber vzorky.** Odberníkom pritlač papierik na vlasy alebo pokožku hlavy.
+3. **Meranie.** Vlož papierik so vzorkou a stlač tlačidlo. LED ho presvieti a senzor zmeria svetlo. Každé ďalšie stlačenie je ďalšia vzorka.
 4. **Výsledok.** Displej ukáže priepustnosť v % voči čistému papieriku. Vyššie číslo znamená viac mazu.
-5. **Nová referencia.** Podržte tlačidlo 1,5 s, referencia sa zmaže.
+5. **Nová referencia.** Podrž tlačidlo 1,5 s, referencia sa zmaže.
 
 [![Ukážka merania](../../../img/demo-strip.jpg)](../../../video/blotly-demo.mp4)
 

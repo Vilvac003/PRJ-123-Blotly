@@ -134,9 +134,9 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: PRJ-123-Blotly -->
 
-# # 07 Maintenance
+# 07 Maintenance
 
-Údržba, drobné vylepšenia a plán aktualizácií.
+Plán údržby a vylepšení je v [zozname vylepšení](./improvement-log.md).
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

@@ -161,7 +161,7 @@ fm_reserved2: ""
 
 ## 5️⃣ Popis riešenia
 - **Riadenie:** ESP32-C3 SuperMini
-- **Meranie:** biela LED (spínaná tranzistorom 2N2222) a digitálny svetelný senzor (I²C) pod meraným papierikom
+- **Meranie:** biela LED (spínaná tranzistorom 2N2222) a svetelný senzor BH1750 (I²C) pod meraným papierikom
 - **Zobrazenie:** OLED 0,96″ 128×64, tlačidlo na spustenie merania
 - **Mechanika:** skrinka s optickým tunelom (95×60×34 mm), kazeta s papierikom, pružinový odberník vzorky; všetko z 3D tlače (čierny PLA/PETG)
 - **Model:** parametrický 3D model skrinky, kazety a odberníka
@@ -186,7 +186,7 @@ fm_reserved2: ""
 - **Prínos:** jasný číselný údaj namiesto odhadu, za zlomok ceny profesionálneho prístroja.
 
 ## 8️⃣ Očakávané výstupy
-- **Dokumentácia:** README, KNIFE článok (Knowledge Contribution), návod na zostavenie
+- **Dokumentácia:** KNIFE článok (Knowledge Contribution), prezentácia, návod na zostavenie
 - **Artefakty:** funkčný prototyp, 3D modely (STL/GLB), firmvér, produktový plagát ([PDF](../../files/blotly-poster.pdf))
 
 ## 📚 Kontext

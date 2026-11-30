@@ -328,6 +328,16 @@ Skrinku, kazetu a odberník vzorky sme navrhli na 3D tlač. Tlačí sa z čierne
 
 Pracovali sme s verzovacím nástrojom Git. Dokumentáciu sme písali v Markdowne a zobrazujeme ju cez Docusaurus. Diagramy sme kreslili v Enterprise Architect.
 
+### LemonTree
+
+Model diagramov je jeden súbor Enterprise Architect (`.qea`). Git s takýmto súborom nevie sám zlúčiť zmeny dvoch ľudí, takže pri úprave naraz by jedna verzia prepísala druhú. Preto sme vyskúšali nástroj **LemonTree** od firmy LieberLieber, ktorý porovnáva a zlučuje modely Enterprise Architect.
+
+**Ako sme ho otestovali:** z nášho modelu sme spravili tri kópie: základ a dve upravené verzie. V prvej sme premenovali triedu „Zariadenie Blotly“ a pridali atribút, v druhej sme premenovali „Používateľ“ a pridali novú triedu „Senzor BH1750“. LemonTree v režime *3-way merge* našiel všetky štyri zmeny bez konfliktu a zlúčil ich do nového modelu.
+
+![Zlučovanie modelu v LemonTree](../img/lemontree-merge.png)
+
+**Čo to znamená pre nás:** obaja môžeme upravovať diagramy a zmeny potom zlúčiť. Test sme robili na kópiách, v reálnej práci sme ho zatiaľ nepoužili. Používame 30-dňovú skúšobnú licenciu. Po jej skončení zostáva model bežným súborom `.qea`, ktorý sa dá otvoriť v Enterprise Architect, a diagramy máme aj ako obrázky.
+
 ## Používateľská príručka
 
 ![Postup používania](../img/workflow.svg)

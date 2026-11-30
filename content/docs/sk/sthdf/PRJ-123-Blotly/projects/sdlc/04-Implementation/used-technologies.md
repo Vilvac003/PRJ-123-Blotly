@@ -140,6 +140,7 @@ fm_reserved2: ""
 - **Firmvér:** Arduino pre ESP32-C3 s knižnicami BH1750 (Christopher Laws) a U8g2 (olikraus)
 - **3D modelovanie a tlač:** parametrický model, FDM tlač z PLA alebo PETG, vrstva 0,2 mm
 - **Diagramy:** Enterprise Architect (ArchiMate, UML)
+- **Zlučovanie modelov:** LemonTree (porovnanie a zlúčenie verzií modelu Enterprise Architect)
 - **Dokumentácia:** Markdown, Docusaurus
 - **Verzovanie:** Git
 

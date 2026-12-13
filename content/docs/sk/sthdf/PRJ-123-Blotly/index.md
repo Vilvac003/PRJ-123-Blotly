@@ -151,7 +151,7 @@ Každé vlasy sú iné. Niektoré sa mastia už na druhý deň, iné vydržia aj
 
 ![Umývanie vlasov príliš často alebo príliš zriedka](./img/dve-krajnosti.jpg)
 
-Umývať príliš často aj príliš zriedka môže vlasom a pokožke uškodiť, a každé vlasy potrebujú niečo iné. Správny rytmus je zvyčajne niekde medzi tým: umývať vtedy, keď to tvoje vlasy naozaj potrebujú. Blotly ti k tomu dá číslo namiesto odhadu.
+Jeden správny počet umytí neexistuje, každé vlasy potrebujú niečo iné. Keď sa umýva zriedka, maz zostáva na pokožke dlhšie a môže ju dráždiť. Keď sa umýva častejšie, než treba, stojí to čas aj peniaze a ostrý šampón môže vysušovať. Blotly ti k rozhodnutiu dá číslo namiesto odhadu.
 
 ### Na čo sa Blotly používa
 

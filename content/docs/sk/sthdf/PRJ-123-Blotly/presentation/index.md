@@ -136,7 +136,9 @@ fm_reserved2: ""
 
 # PRJ-123 — Presentation
 
-![Odber vzorky papierikom pri koreňoch vlasov](../img/hair-care.jpg)
+## Blotly — domáci merač mastnoty vlasov
+
+![Odber vzorky papierikom pri koreňoch vlasov](../img/titulka.jpg)
 
 ## Zdravé vlasy začínajú pri pokožke hlavy
 
@@ -148,26 +150,7 @@ Každé vlasy sú iné. Niektoré sa mastia už na druhý deň, iné vydržia aj
 - **Nastav si rutinu.** Sleduj, ako vlasy reagujú na šampón a zmeny v starostlivosti.
 - **Dopraj im presne toľko, koľko treba.** Bez zbytočného umývania a bez zbytočného čakania.
 
-### Prečo záleží na správnom umývaní
-
-![Umývanie vlasov príliš často alebo príliš zriedka](../img/dve-krajnosti.jpg)
-
-Umývať príliš často aj príliš zriedka môže vlasom a pokožke uškodiť, a každé vlasy potrebujú niečo iné. Správny rytmus je zvyčajne niekde medzi tým: umývať vtedy, keď to tvoje vlasy naozaj potrebujú. Blotly ti k tomu dá číslo namiesto odhadu.
-
-### Na čo sa Blotly používa
-
-- **Rozhodnúť, či už vlasy umyť.** Zmeraj ráno a podľa čísla zistíš, či môžeš s umytím ešte počkať.
-- **Nastaviť si vlastnú rutinu.** Meraj v pravidelných dňoch a uvidíš, ako rýchlo sa tvoje vlasy mastia.
-- **Porovnať šampóny a starostlivosť.** Po zmene šampónu alebo spôsobu umývania sleduj, či sa vlasy mastia pomalšie alebo rýchlejšie.
-- **Všímať si zmeny pokožky hlavy.** Ak sa čísla dlhodobo výrazne menia, môže to byť podnet porozprávať sa s odborníkom.
-- **Ukázať klientovi stav vlasov.** Kaderníctva a štúdiá majú lacnú pomôcku do rozhovoru s klientom.
-- **Učiť sa a stavať.** Kutilovia a študenti sa pri stavbe naučia, ako spolu fungujú senzor, mikrokontrolér a 3D tlač.
-
-Hodnota na displeji je **relatívna**: porovnáva papierik so vzorkou s čistým papierikom, ktorý si zmeral predtým. Zatiaľ nie je kalibrovaná voči profesionálnemu prístroju, preto merania porovnávaj len medzi sebou.
-
-*Blotly je učebný prototyp a nenahrádza lekára ani zdravotnícky prístroj.*
-
-## Blotly — Umyť dnes? Zmeraj, nehádaj.
+**Blotly — Umyť dnes? Zmeraj, nehádaj.**
 
 | | |
 |---|---|
@@ -181,7 +164,44 @@ My sme sa rozhodli zistiť, či sa dá mastnota vlasov zmerať lacno a doma. Vý
 
 ▶ [Video merania (22 s)](../video/blotly-demo.mp4)
 
-### Popis riešenia
+## Problém: umývame podľa zvyku
+
+![Umývanie vlasov príliš často alebo príliš zriedka](../img/dve-krajnosti.jpg)
+
+Jeden správny počet umytí neexistuje, každé vlasy potrebujú niečo iné. Keď sa umýva zriedka, maz zostáva na pokožke dlhšie a môže ju dráždiť. Keď sa umýva častejšie, než treba, stojí to čas aj peniaze a ostrý šampón môže vysušovať. Blotly ti k rozhodnutiu dá číslo namiesto odhadu.
+
+## Čo hovoria prieskumy a štúdie
+
+| Zistenie | Zdroj |
+|----------|-------|
+| Ľudia umývajú vlasy veľmi rozdielne: z vyše 2 000 opýtaných žien 45 % 2 až 3-krát týždenne, 21 % každý druhý deň a len asi 1 z 10 denne. | [prieskum Philip Kingsley, 2025](https://www.saloninternational.co.za/post/how-often-do-women-wash-their-hair-every-week) |
+| Lupiny trápia približne polovicu dospelých. | [Borda a Wikramanayake, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4852869/) |
+| Frekvencia umývania súvisí so stavom pokožky hlavy a so spokojnosťou s vlasmi. V skúmanej ázijskej populácii vyšlo častejšie umývanie lepšie ako raz týždenne. | [Punyani a kol., 2021](https://karger.com/sad/article/7/3/183/295193/) |
+| Trh so starostlivosťou o vlasy a pokožku hlavy má podľa odhadu do roku 2033 dosiahnuť asi 150 miliárd USD. | [Grand View Research](https://www.grandviewresearch.com/press-release/global-hair-care-market) |
+
+Z toho nám vychádza: ľudia sa starajú o vlasy rôzne, na starostlivosť míňajú veľa peňazí a rozhodujú sa najmä podľa pocitu.
+
+## Na čo sa Blotly používa
+
+- **Rozhodnúť, či už vlasy umyť.** Zmeraj ráno a podľa čísla zistíš, či môžeš s umytím ešte počkať.
+- **Nastaviť si vlastnú rutinu.** Meraj v pravidelných dňoch a uvidíš, ako rýchlo sa tvoje vlasy mastia.
+- **Porovnať šampóny a starostlivosť.** Po zmene šampónu alebo spôsobu umývania sleduj, či sa vlasy mastia pomalšie alebo rýchlejšie.
+- **Všímať si zmeny pokožky hlavy.** Ak sa čísla dlhodobo výrazne menia, môže to byť podnet porozprávať sa s odborníkom.
+- **Ukázať klientovi stav vlasov.** Kaderníctva a štúdiá majú lacnú pomôcku do rozhovoru s klientom.
+- **Učiť sa a stavať.** Kutilovia a študenti sa pri stavbe naučia, ako spolu fungujú senzor, mikrokontrolér a 3D tlač.
+
+Hodnota na displeji je **relatívna**: porovnáva papierik so vzorkou s čistým papierikom, ktorý si zmeral predtým. Zatiaľ nie je kalibrovaná voči profesionálnemu prístroju, preto merania porovnávaj len medzi sebou.
+
+*Blotly je učebný prototyp a nenahrádza lekára ani zdravotnícky prístroj.*
+
+## Pre koho je
+
+- **Bežní ľudia**, ktorí chcú vedieť, kedy vlasy naozaj umyť.
+- **Ľudia s citlivou alebo rýchlo sa mastiacou pokožkou**, ktorí skúšajú šampóny a chcú vidieť rozdiel.
+- **Kaderníctva a vlasové štúdiá** ako pomôcka pri poradenstve.
+- **Kutilovia, študenti a školy** ako stavebnica na učenie.
+
+## Ako to funguje v skratke
 
 Blotly meria, koľko svetla prejde zmatňujúcim papierikom. Čistý papierik je takmer nepriehľadný, ale keď nasaje maz, stane sa priesvitným. Používanie je jednoduché:
 
@@ -192,7 +212,23 @@ Blotly meria, koľko svetla prejde zmatňujúcim papierikom. Čistý papierik je
 
 ![Princíp merania](../img/principle.svg)
 
-### Súčiastky
+## Komu a za koľko
+
+| Riešenie | Orientačná cena | Poznámka |
+|----------|-----------------|----------|
+| [Profesionálny Sebumeter SM 815](https://www.courage-khazaka.com/en/scientific-products/occupational-health/occupational-health/151-sebumeter-e) | na vyžiadanie u predajcu | laboratórny prístroj |
+| Kamerový analyzátor pokožky hlavy | okolo 160 € | ukazuje obraz pokožky |
+| Lacné testery z internetových trhovísk | asi 15 až 50 € | väčšinou na pleť tváre, presnosť sa neuvádza |
+| **Blotly, súčiastky** | **približne 30 €** | náš prototyp |
+
+Náš návrh, ako by sa Blotly mohlo predávať (nie je overený prieskumom trhu):
+
+- **Stavebnica** za 39 € pre kutilov a školy.
+- **Zložené zariadenie** za 59 € pre domácnosti.
+- **Balenie pre salón** za 89 € so zásobou papierikov.
+- Opakovaný predaj **náhradných papierikov**.
+
+## Súčiastky
 
 | | | |
 |---|---|---|
@@ -210,7 +246,7 @@ Blotly meria, koľko svetla prejde zmatňujúcim papierikom. Čistý papierik je
 
 Orientačne vychádza zariadenie na približne **30 €**. Na meranie nepotrebujeme počítač, výsledok ukáže displej.
 
-### Použité technológie v skratke
+## Použité technológie v skratke
 
 - **ESP32-C3:** malý mikrokontrolér (počítač na čipe), ktorý spúšťa náš program, číta tlačidlo a ovláda LED a displej.
 - **Senzor BH1750:** meria osvetlenie v luxoch (lx). My ním meriame, koľko svetla prešlo papierikom.
@@ -376,6 +412,16 @@ Ako vyzerá meranie v skutočnosti:
 | ![Prototyp](../img/real-breadboard-overview.jpg) | ![Detail zapojenia](../img/real-breadboard-detail.jpg) |
 
 Prototyp zatiaľ beží na breadboarde, bez 3D skrinky.
+
+## V čom je Blotly iný
+
+| | Profesionálny prístroj | Lacný tester | Blotly |
+|---|---|---|---|
+| Cena | vysoká | nízka | nízka (súčiastky asi 30 €) |
+| Vzorka z pokožky hlavy a vlasov | áno | väčšinou určený na tvár | áno, papierikom |
+| Princíp merania je opísaný | áno | väčšinou nie | áno, celý |
+| Dá sa opraviť a upraviť | obmedzene | nie | áno |
+| Kalibrované hodnoty | áno | neznáme | zatiaľ nie |
 
 ## Závery a budúci vývoj
 

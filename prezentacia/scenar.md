@@ -51,7 +51,7 @@ Odhad: **asi 5 minút každý** (spolu 10 minút). Ukazuje sa stránka **Prezent
 
 ### 5b. Aplikácia (45 s) [Aplikácia v mobile]
 
-> Pripravili sme aj webovú aplikáciu, ktorá sa so zariadením spája cez Bluetooth. Prevedie vás meraním, povie, či sú vlasy suché, normálne alebo mastné, a ukladá históriu s grafom. Na obrázku je demo so simulovanými údajmi a hranice sú zatiaľ odhad.
+> Máme aj hotovú webovú aplikáciu, ktorá sa so zariadením spája cez Bluetooth. Prevedie vás meraním, povie, či sú vlasy suché, normálne alebo mastné, a ukladá históriu s grafom. Na obrázku je demo so simulovanými údajmi a hranice sú zatiaľ odhad.
 
 ### 6. Komu a za koľko (60 s) [Komu a za koľko]
 
@@ -95,7 +95,7 @@ Odhad: **asi 5 minút každý** (spolu 10 minút). Ukazuje sa stránka **Prezent
 
 ### 6. Záver (30 s) [Závery a budúci vývoj]
 
-> Máme fungujúci prototyp na breadboarde. Ďalej ho chceme dať do skrinky, overiť opakovateľnosť, porovnať ho s profesionálnym prístrojom a overiť aplikáciu na skutočných meraniach. Ďakujeme, radi odpovieme na otázky.
+> Máme fungujúci prototyp na breadboarde. Ďalej ho chceme dať do skrinky, overiť opakovateľnosť, porovnať ho s profesionálnym prístrojom a spresniť kalibráciu v aplikácii. Ďakujeme, radi odpovieme na otázky.
 
 ---
 

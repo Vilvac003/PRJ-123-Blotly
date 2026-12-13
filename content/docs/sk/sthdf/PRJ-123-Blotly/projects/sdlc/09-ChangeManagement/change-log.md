@@ -144,6 +144,7 @@ fm_reserved2: ""
 | 2026-11-02 | Založený repozitár, dokumentácia, plagát Blotly |
 | 2026-11-09 | Zapojenie elektroniky na breadboarde, fotky a schémy |
 | 2026-11-16 | Funkčný prototyp s firmvérom, ukážkové meranie (video), diagramy upravené podľa skutočného správania, nový plagát |
+| 2026-12-13 | Hotová mobilná webová aplikácia (Bluetooth, história a graf), fotky z testovania |
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

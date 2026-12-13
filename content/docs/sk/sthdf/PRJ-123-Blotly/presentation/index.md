@@ -214,7 +214,7 @@ Blotly meria, koľko svetla prejde zmatňujúcim papierikom. Čistý papierik je
 
 ## Aplikácia v mobile
 
-K zariadeniu sme pripravili aj webovú aplikáciu. S meračom sa spája cez **Bluetooth** a netreba nič inštalovať.
+K zariadeniu patrí **hotová webová aplikácia**. S meračom sa spája cez **Bluetooth** a netreba nič inštalovať.
 
 ![Aplikácia Sebum Meter: výsledok merania a graf podľa dní od umytia](../img/app.jpg)
 
@@ -453,7 +453,7 @@ Blotly je zatiaľ prototyp, ale funguje. Čo by sme chceli ešte urobiť:
 - **Opakovateľnosť:** urobiť viac meraní a skontrolovať, či dáva zariadenie rovnaké hodnoty.
 - **Porovnanie s referenčným prístrojom:** zistiť, ako dobre naše percentá zodpovedajú profesionálnemu sebumetru.
 - **Úrovne mastnoty:** predbežné hranice pre suché, normálne a mastné vlasy overiť na viacerých ľuďoch.
-- **Aplikácia:** dokončiť a overiť ju spolu so zariadením na skutočných meraniach.
+- **Aplikácia:** je hotová, ďalej ju chceme doplniť o presnejšiu kalibráciu.
 - **Rôzne vlasy a papieriky:** otestovať ďalšie typy vlasov a papierikov.
 
 ![Plagát Blotly](../img/poster-preview.png)

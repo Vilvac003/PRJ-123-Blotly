@@ -185,6 +185,7 @@ fm_reserved2: ""
 | 3D model | ✅ hotové (úprava na BH1750 je v zozname vylepšení) |
 | Prototyp | ✅ funkčný na breadboarde, 3D skrinka je ďalší krok |
 | Firmvér a meranie | ✅ referencia a meranie vzorky v % |
+| Mobilná aplikácia | ✅ hotová (Bluetooth, história, graf, export CSV) |
 | Dokumentácia a prezentácia | ✅ slides, SDLC, diagramy, plagát |
 
 ## Navigácia

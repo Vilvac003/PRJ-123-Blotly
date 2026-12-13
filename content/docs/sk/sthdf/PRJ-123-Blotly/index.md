@@ -170,7 +170,7 @@ Hodnota na displeji je **relatívna**: porovnáva papierik so vzorkou s čistým
 
 *Viliam Vachan (ST048), Tomáš Majerník (ST039)*
 
-**V skratke:** Blotly je lacný merač mastnoty vlasov. Zmatňujúci papierik z vlasov nasaje maz, LED ho presvieti a svetelný senzor zmeria, koľko svetla prešlo. Čím viac mazu, tým viac svetla. Číslo ukáže displej. **Prototyp funguje**, môžete si ho pozrieť na videu. Skrinku a odberník vzorky si môže každý vytlačiť na 3D tlačiarni a elektroniku zložiť z bežných súčiastok za približne 30 €.
+**V skratke:** Blotly je lacný merač mastnoty vlasov. Zmatňujúci papierik z vlasov nasaje maz, LED ho presvieti a svetelný senzor zmeria, koľko svetla prešlo. Čím viac mazu, tým viac svetla. Číslo ukáže displej. **Prototyp funguje**, môžete si ho pozrieť na videu. Skrinku a odberník vzorky si môže každý vytlačiť na 3D tlačiarni a elektroniku zložiť z bežných súčiastok za približne 30 €. K zariadeniu patrí hotová mobilná webová aplikácia s históriou a grafom.
 
 [![Ukážka merania](./img/demo-strip.jpg)](./video/blotly-demo.mp4)
 

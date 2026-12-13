@@ -174,6 +174,7 @@ fm_reserved2: ""
   - [x] Implementácia (súčiastky, zapojenie, firmvér, funkčný prototyp)
   - [x] Testovanie (základný funkčný test, referencia a meranie vzorky)
   - [x] Prezentácia (plagát, slides, video)
+  - [x] Mobilná webová aplikácia (Bluetooth, história a graf meraní)
 
 ### 📅 Míľniky a výstupy
 - **Do januára dodáme:**
@@ -187,7 +188,7 @@ fm_reserved2: ""
 
 ## 8️⃣ Očakávané výstupy
 - **Dokumentácia:** KNIFE článok (Knowledge Contribution), prezentácia, návod na zostavenie
-- **Artefakty:** funkčný prototyp, 3D modely (STL/GLB), firmvér, produktový plagát ([PDF](../../files/blotly-poster.pdf))
+- **Artefakty:** funkčný prototyp, mobilná webová aplikácia, 3D modely (STL/GLB), firmvér, produktový plagát ([PDF](../../files/blotly-poster.pdf))
 
 ## 📚 Kontext
 - Sebumeter SM 815 (Courage + Khazaka), SebumScale (Delfin Technologies)
@@ -202,7 +203,7 @@ fm_reserved2: ""
 
 ## 9️⃣ Reflexia a ďalšie kroky
 - Očakávame, že sa naučíme návrh optického merania, prácu s I²C senzormi a návrh dielov pre 3D tlač.
-- Ďalší rozvoj: kalibrácia, ukladanie meraní, mobilná aplikácia, porovnanie s profesionálnym prístrojom.
+- Ďalší rozvoj: kalibrácia a porovnanie s profesionálnym prístrojom (ukladanie meraní a mobilná aplikácia sú hotové).
 
 ---
 

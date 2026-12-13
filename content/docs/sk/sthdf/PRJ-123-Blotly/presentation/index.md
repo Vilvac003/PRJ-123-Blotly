@@ -212,6 +212,21 @@ Blotly meria, koľko svetla prejde zmatňujúcim papierikom. Čistý papierik je
 
 ![Princíp merania](../img/principle.svg)
 
+## Aplikácia v mobile
+
+K zariadeniu sme pripravili aj webovú aplikáciu. S meračom sa spája cez **Bluetooth** a netreba nič inštalovať.
+
+![Aplikácia Sebum Meter: výsledok merania a graf podľa dní od umytia](../img/app.jpg)
+
+*Ukážka je z demo režimu, údaje sú simulované.*
+
+- **Vedie meraním v troch krokoch:** priložiť papierik k pokožke, počkať, kým sa odparí pot, a zmerať.
+- **Ukáže výsledok slovom:** suché, normálne alebo mastné.
+- **Pamätá si históriu:** kto meral, koľko dní po umytí a na ktorom mieste hlavy.
+- **Kreslí graf**, ako mastnota rastie s dňami od umytia, a údaje sa dajú stiahnuť do tabuľky (CSV).
+
+Hodnoty v mikrogramoch (µg) a hranice medzi suchými, normálnymi a mastnými vlasmi sú zatiaľ **odhad**: kalibrácia je simulovaná z jedného nameraného bodu.
+
 ## Komu a za koľko
 
 | Riešenie | Orientačná cena | Poznámka |
@@ -413,6 +428,13 @@ Ako vyzerá meranie v skutočnosti:
 
 Prototyp zatiaľ beží na breadboarde, bez 3D skrinky.
 
+## Testovanie so vzorkami
+
+| | | |
+|---|---|---|
+| ![Argánový olej a technický acetón](../img/test-pomocky.jpg) | ![Uloženie referencie v tme](../img/test-referencia.jpg) | ![Zmatňujúci papierik a výsledok na displeji](../img/test-papierik.jpg) |
+| Pomôcky na skúšobné vzorky: argánový olej a technický acetón | Uložená referencia čistého papierika (26 115 lx) | Zmatňujúci papierik a výsledok vzorky na displeji |
+
 ## V čom je Blotly iný
 
 | | Profesionálny prístroj | Lacný tester | Blotly |
@@ -430,8 +452,8 @@ Blotly je zatiaľ prototyp, ale funguje. Čo by sme chceli ešte urobiť:
 - **Skrinka:** vytlačiť a osadiť zariadenie do skrinky, aby bolo svetlotesné a prenosné.
 - **Opakovateľnosť:** urobiť viac meraní a skontrolovať, či dáva zariadenie rovnaké hodnoty.
 - **Porovnanie s referenčným prístrojom:** zistiť, ako dobre naše percentá zodpovedajú profesionálnemu sebumetru.
-- **Úrovne mastnoty:** podľa nameraných hodnôt určiť hranice pre suché, normálne a mastné vlasy.
-- **Bezdrôtové pripojenie a aplikácia:** ESP32-C3 má Wi-Fi aj Bluetooth, takže by sa výsledky dali posielať do mobilu a ukladať do histórie.
+- **Úrovne mastnoty:** predbežné hranice pre suché, normálne a mastné vlasy overiť na viacerých ľuďoch.
+- **Aplikácia:** dokončiť a overiť ju spolu so zariadením na skutočných meraniach.
 - **Rôzne vlasy a papieriky:** otestovať ďalšie typy vlasov a papierikov.
 
 ![Plagát Blotly](../img/poster-preview.png)

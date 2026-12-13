@@ -49,6 +49,10 @@ Odhad: **asi 5 minút každý** (spolu 10 minút). Ukazuje sa stránka **Prezent
 
 *(Pusti video. Počas neho hovor: „Referencia… vzorka… a výsledok 142,7 percenta.“)*
 
+### 5b. Aplikácia (45 s) [Aplikácia v mobile]
+
+> Pripravili sme aj webovú aplikáciu, ktorá sa so zariadením spája cez Bluetooth. Prevedie vás meraním, povie, či sú vlasy suché, normálne alebo mastné, a ukladá históriu s grafom. Na obrázku je demo so simulovanými údajmi a hranice sú zatiaľ odhad.
+
 ### 6. Komu a za koľko (60 s) [Komu a za koľko]
 
 > Mastnota sa dá merať profesionálnym Sebumetrom, ale to je laboratórny prístroj, ktorého cenu predajca uvádza až na vyžiadanie. Kamerové analyzátory stoja okolo 160 eur. Lacné testery za 15 až 50 eur sú väčšinou na pleť tváre a presnosť neuvádzajú.
@@ -81,13 +85,17 @@ Odhad: **asi 5 minút každý** (spolu 10 minút). Ukazuje sa stránka **Prezent
 
 *(Používateľskú príručku a Finálny prototyp len preleť: „Takto sa používa a takto vyzerá náš prototyp.“ Video už bolo.)*
 
+### 4b. Testovanie (45 s) [Testovanie so vzorkami]
+
+> Zariadenie sme skúšali so vzorkami. Na fotkách vidíte pomôcky, uloženú referenciu a meranie papierika. Aplikácia prepočítava percentá na mikrogramy zatiaľ len podľa modelu z jedného nameraného bodu, preto ďalší krok je poriadna kalibrácia.
+
 ### 5. V čom je iný (45 s) [V čom je Blotly iný]
 
 > Oproti profesionálnemu prístroju je Blotly výrazne lacnejší. Oproti lacným testerom je určený na vzorku z pokožky hlavy, vieme presne, ako meria, a dá sa opraviť aj upraviť. Férovo: nie je kalibrovaný, takže čísla porovnávame len medzi sebou.
 
 ### 6. Záver (30 s) [Závery a budúci vývoj]
 
-> Máme fungujúci prototyp na breadboarde. Ďalej ho chceme dať do skrinky, overiť opakovateľnosť, porovnať ho s profesionálnym prístrojom a pridať aplikáciu v mobile. Ďakujeme, radi odpovieme na otázky.
+> Máme fungujúci prototyp na breadboarde. Ďalej ho chceme dať do skrinky, overiť opakovateľnosť, porovnať ho s profesionálnym prístrojom a overiť aplikáciu na skutočných meraniach. Ďakujeme, radi odpovieme na otázky.
 
 ---
 
